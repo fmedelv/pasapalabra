@@ -45,6 +45,9 @@ const TEENS_OWN_WORDS = ['Quedada', 'Zona', 'Yate', 'Zombi', 'Instituto']
 /** Definiciones de la reserva infantil demasiado de niños pequeños (o de colegio) para adolescentes. */
 const CHILDISH = /cuento|dibujos|minecraft|pok[eé]mon|ninjago|\bni[nñ]os\b|juguete|columpio|recreo|patio/i
 
+/** Palabras infantiles demasiado básicas para compartirlas con adolescentes. */
+const TOO_BASIC_FOR_TEENS = 'Abeja Almohada Azúcar Balón Bicicleta Botella Burbuja Caramelo Castillo Cocina Columpio Canasta Dado Delfín Desayuno Dibujo Dinosaurio Dragón Dulce Elefante Espada Falda Fiesta Fútbol Galleta Golosina Granja Guante Hada Helado Helicóptero Hierba Hoja Huella Hámster Idea Iglesia Iglú Imán Insecto Internet Jabón Jarra Jirafa Judía Jueves Jugo Lago Leche León Lobo Lápiz Mariposa Mesa Mochila Nadar Nariz Navidad Nido Nieve Nuez Bañador Baño Niño Piña Piñata Oreja Oso Oveja Película Perro Pirata Piscina Plátano Pájaro Quince Rana Ratón Regalo Risa Robot Silla Sirena Sombrero Sopa Superhéroe Tambor Taza Tiburón Tigre Tijeras Tobogán Tren Unicornio Uva Uña Útil Vaca Verde Yogur Zanahoria Zapatos Disfraz Dormitorio Estuche Foca Fresa Gorila Huevo Naranja Pingüino Puzle Tortuga Caracol Campana Cohete Corona Circo Cangrejo Bandera Bombilla Bigote Escoba Escalera Farola Fuente Flan Gusano Hormiga Jaula Limón Melocotón Maleta Martillo Nevera Olla Paraguas Sartén Sillón Tenedor Toalla Tiza Vaso Ventana Paloma Pato Canguro Zapatilla Zapatero'.split(' ')
+
 /** Ids de adultos con cultura pop aptos para jóvenes (revisados uno a uno; ver README de la propuesta). */
 const ADULTS_POP_TO_YOUNG = [
   502, 512, 517, 518, 519, 525, 537, 531, 543, 560, 561, 565, 568, 570, 572, 586, 598, 600, 605, 615, 617, 621, 627, 628, 647, 648,
@@ -66,7 +69,7 @@ export const RULES: Rule[] = [
   { label: 'Vocabulario formal de jóvenes → adultos', from: 'young', to: ['adults'], formal: true },
 
   // ---- Vocabulario cotidiano infantil: baja el nivel de adolescentes sin preguntas de instituto
-  { label: 'Vocabulario cotidiano infantil → adolescentes', from: 'kids', to: ['teens'], formal: true, skipDefinition: new RegExp(`${SCHOOL.source}|${CHILDISH.source}`, 'i') },
+  { label: 'Vocabulario cotidiano infantil → adolescentes', from: 'kids', to: ['teens'], formal: true, skipDefinition: new RegExp(`${SCHOOL.source}|${CHILDISH.source}`, 'i'), skipNames: TOO_BASIC_FOR_TEENS },
 
   // ---- Cultura pop de adultos que los jóvenes conocen (los 90 en adelante y los clásicos)
   { label: 'Cultura pop de adultos → jóvenes', from: 'adults', to: ['young'], ids: ADULTS_POP_TO_YOUNG },

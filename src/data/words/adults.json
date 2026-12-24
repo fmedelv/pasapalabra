@@ -3828,10 +3828,7 @@
     "word": "Coherencia",
     "definition": "Conexión lógica y congruencia armoniosa entre las distintas partes integrantes de un sistema o conducta.",
     "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
+    "isPop": false
   },
   {
     "id": "1669",
@@ -6066,10 +6063,7 @@
     "word": "Jerarquía",
     "definition": "Organización escalonada de grados y categorías subordinadas dentro de una corporación militar o civil.",
     "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
+    "isPop": false
   },
   {
     "id": "1869",
@@ -8744,10 +8738,7 @@
     "word": "Reacción",
     "definition": "Modificación física o química que altera la estructura de unas sustancias para crear compuestos nuevos.",
     "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
+    "isPop": false
   },
   {
     "id": "2114",
@@ -9688,10 +9679,7 @@
     "word": "Umbral",
     "definition": "Famoso escritor y columnista de prensa madrileño célebre en televisión por reclamar hablar de su libro: Francisco ...",
     "profile": "adults",
-    "isPop": true,
-    "also": [
-      "young"
-    ]
+    "isPop": true
   },
   {
     "id": "2198",
@@ -10424,10 +10412,7 @@
     "word": "Clímax",
     "definition": "Momento culminante de mayor intensidad, tensión dramática o emoción en una obra teatral o poema.",
     "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
+    "isPop": false
   },
   {
     "id": "2264",
@@ -10448,10 +10433,7 @@
     "word": "Exilio",
     "definition": "Expulsión o extrañamiento forzado de una persona lejos de su patria por motivos ideológicos o bélicos.",
     "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
+    "isPop": false
   },
   {
     "id": "2266",
@@ -11336,30 +11318,6 @@
     ]
   },
   {
-    "id": "289",
-    "letter": "A",
-    "position": "starts_with",
-    "word": "Atmósfera",
-    "definition": "Capa de gases que rodea la Tierra y la protege de la radiación solar.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "290",
-    "letter": "A",
-    "position": "starts_with",
-    "word": "Autonomía",
-    "definition": "Capacidad de tomar decisiones y actuar por cuenta propia sin depender de otros.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "293",
     "letter": "B",
     "position": "starts_with",
@@ -11372,47 +11330,11 @@
     ]
   },
   {
-    "id": "294",
-    "letter": "B",
-    "position": "starts_with",
-    "word": "Bacteria",
-    "definition": "Microorganismo unicelular sin núcleo diferenciado que puede ser beneficioso o patógeno.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "297",
-    "letter": "B",
-    "position": "starts_with",
-    "word": "Biodiversidad",
-    "definition": "Variedad de especies animales y vegetales que habitan en un ecosistema.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "298",
     "letter": "B",
     "position": "starts_with",
     "word": "Biología",
     "definition": "Ciencia que estudia la estructura, funcionamiento y evolución de los seres vivos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "302",
-    "letter": "B",
-    "position": "starts_with",
-    "word": "Bóveda",
-    "definition": "Estructura arquitectónica curvada que cubre el espacio entre muros o columnas.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -11444,107 +11366,11 @@
     ]
   },
   {
-    "id": "309",
-    "letter": "C",
-    "position": "starts_with",
-    "word": "Criterio",
-    "definition": "Pauta o principio que se utiliza para juzgar, discernir o valorar una cuestión.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "311",
-    "letter": "C",
-    "position": "starts_with",
-    "word": "Crónica",
-    "definition": "Género periodístico o literario que narra hechos reales siguiendo un orden cronológico.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "312",
-    "letter": "C",
-    "position": "starts_with",
-    "word": "Célula",
-    "definition": "Unidad morfológica y funcional básica más pequeña de todos los seres vivos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "314",
-    "letter": "D",
-    "position": "starts_with",
-    "word": "Democracia",
-    "definition": "Sistema político en el que el poder reside en el pueblo mediante elecciones libres.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "315",
-    "letter": "D",
-    "position": "starts_with",
-    "word": "Densidad",
-    "definition": "Relación matemática entre la masa de un cuerpo y el volumen que ocupa.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "316",
     "letter": "D",
     "position": "starts_with",
     "word": "Dinámica",
     "definition": "Parte de la mecánica clásica que estudia el movimiento de los cuerpos en relación con las fuerzas.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "319",
-    "letter": "D",
-    "position": "starts_with",
-    "word": "Diámetro",
-    "definition": "Línea recta que une dos puntos de una circunferencia pasando por su centro.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "322",
-    "letter": "E",
-    "position": "starts_with",
-    "word": "Ecosistema",
-    "definition": "Comunidad biológica de seres vivos que interactúan con su medio físico.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "323",
-    "letter": "E",
-    "position": "starts_with",
-    "word": "Ecuación",
-    "definition": "Igualdad algebraica que contiene una o varias incógnitas que se deben despejar.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -11576,66 +11402,6 @@
     ]
   },
   {
-    "id": "330",
-    "letter": "E",
-    "position": "starts_with",
-    "word": "Evolución",
-    "definition": "Proceso continuo de cambio genético y adaptación biológica de las especies a lo largo del tiempo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "333",
-    "letter": "F",
-    "position": "starts_with",
-    "word": "Filosofía",
-    "definition": "Disciplina que reflexiona sobre la naturaleza de la realidad, el conocimiento y la moral.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "337",
-    "letter": "F",
-    "position": "starts_with",
-    "word": "Fotosíntesis",
-    "definition": "Proceso químico mediante el cual las plantas convierten la luz solar y el agua en glucosa y oxígeno.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "338",
-    "letter": "F",
-    "position": "starts_with",
-    "word": "Frecuencia",
-    "definition": "Número de repeticiones de una onda o fenómeno periódico por unidad de tiempo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "339",
-    "letter": "F",
-    "position": "starts_with",
-    "word": "Fricción",
-    "definition": "Fuerza de rozamiento que se opone al deslizamiento de una superficie sobre otra.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "340",
     "letter": "F",
     "position": "starts_with",
@@ -11648,95 +11414,11 @@
     ]
   },
   {
-    "id": "342",
-    "letter": "G",
-    "position": "starts_with",
-    "word": "Genética",
-    "definition": "Parte de la biología que estudia cómo se transmiten los caracteres hereditarios de padres a hijos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "343",
-    "letter": "G",
-    "position": "starts_with",
-    "word": "Geometría",
-    "definition": "Rama de las matemáticas que estudia las propiedades de figuras en el plano o en el espacio.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "353",
-    "letter": "H",
-    "position": "starts_with",
-    "word": "Hemisferio",
-    "definition": "Cada una de las dos mitades, norte o sur, en que el ecuador divide el globo terráqueo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "354",
-    "letter": "H",
-    "position": "starts_with",
-    "word": "Hipótesis",
-    "definition": "Suposición con base científica que se formula provisionalmente para ser comprobada con experimentos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "355",
-    "letter": "H",
-    "position": "starts_with",
-    "word": "Hormona",
-    "definition": "Sustancia química secretada por glándulas que viaja por la sangre regulando funciones del cuerpo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "359",
     "letter": "I",
     "position": "starts_with",
     "word": "Ilustración",
     "definition": "Movimiento intelectual y cultural europeo del siglo XVIII centrado en la razón y la ciencia.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "360",
-    "letter": "I",
-    "position": "starts_with",
-    "word": "Inercia",
-    "definition": "Propiedad de los cuerpos de resistirse a cambiar su estado de reposo o movimiento sin una fuerza exterior.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "362",
-    "letter": "I",
-    "position": "starts_with",
-    "word": "Inmunidad",
-    "definition": "Capacidad del organismo para resistir o combatir una infección o enfermedad mediante defensas.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -11780,155 +11462,11 @@
     ]
   },
   {
-    "id": "375",
-    "letter": "L",
-    "position": "starts_with",
-    "word": "Latitud",
-    "definition": "Distancia angular medida en grados desde cualquier punto de la Tierra hasta la línea del ecuador.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "377",
-    "letter": "L",
-    "position": "starts_with",
-    "word": "Literatura",
-    "definition": "Arte de la expresión escrita o hablada a través de novelas, poesía y teatro.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "379",
-    "letter": "L",
-    "position": "starts_with",
-    "word": "Longitud",
-    "definition": "Dimensión de una línea o distancia física entre dos puntos del espacio.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "381",
-    "letter": "L",
-    "position": "starts_with",
-    "word": "Lógica",
-    "definition": "Método o razonamiento en el que las conclusiones se derivan válidamente de premisas.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "385",
-    "letter": "M",
-    "position": "starts_with",
-    "word": "Metabolismo",
-    "definition": "Conjunto de reacciones químicas celulares que transforman los nutrientes en energía.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "386",
-    "letter": "M",
-    "position": "starts_with",
-    "word": "Molécula",
-    "definition": "Grupo estable de átomos unidos químicamente que constituye la menor porción de una sustancia pura.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "387",
-    "letter": "M",
-    "position": "starts_with",
-    "word": "Monarquía",
-    "definition": "Forma de gobierno en la que la jefatura del Estado recae de forma vitalicia y hereditaria en un rey.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "389",
-    "letter": "N",
-    "position": "starts_with",
-    "word": "Nebulosa",
-    "definition": "Enorme nube interestelar compuesta de gas y polvo cósmico donde nacen las estrellas.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "392",
-    "letter": "N",
-    "position": "starts_with",
-    "word": "Neurona",
-    "definition": "Célula especializada del sistema nervioso capaz de transmitir impulsos eléctricos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "396",
-    "letter": "N",
-    "position": "starts_with",
-    "word": "Nutrición",
-    "definition": "Proceso biológico mediante el cual los seres vivos asimilan los alimentos necesarios para subsistir.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "397",
-    "letter": "N",
-    "position": "starts_with",
-    "word": "Núcleo",
-    "definition": "Parte central más densa e interna de una célula, de un átomo o de un planeta.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "413",
     "letter": "O",
     "position": "starts_with",
     "word": "Óptica",
     "definition": "Rama de la física que estudia el comportamiento de la luz y sus fenómenos de refracción y reflexión.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "414",
-    "letter": "O",
-    "position": "starts_with",
-    "word": "Órbita",
-    "definition": "Trayectoria curva que describe un cuerpo celeste alrededor de otro bajo la influencia de la gravedad.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -11984,18 +11522,6 @@
     ]
   },
   {
-    "id": "424",
-    "letter": "P",
-    "position": "starts_with",
-    "word": "Protón",
-    "definition": "Partícula subatómica con carga eléctrica positiva presente en el núcleo del átomo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "435",
     "letter": "R",
     "position": "starts_with",
@@ -12025,30 +11551,6 @@
     "position": "starts_with",
     "word": "Resonancia",
     "definition": "Aumento de la amplitud de vibración cuando la frecuencia coincide con la frecuencia propia del sistema.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "440",
-    "letter": "S",
-    "position": "starts_with",
-    "word": "Satélite",
-    "definition": "Cuerpo celeste natural o dispositivo artificial que orbita alrededor de un planeta.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "442",
-    "letter": "S",
-    "position": "starts_with",
-    "word": "Simbiosis",
-    "definition": "Asociación estrecha y continuada entre dos especies biológicas con beneficio mutuo.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -12104,18 +11606,6 @@
     ]
   },
   {
-    "id": "453",
-    "letter": "T",
-    "position": "starts_with",
-    "word": "Tragedia",
-    "definition": "Obra dramática de tono solemne cuyo desenlace suele ser desdichado para sus personajes.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "458",
     "letter": "U",
     "position": "starts_with",
@@ -12128,47 +11618,11 @@
     ]
   },
   {
-    "id": "466",
-    "letter": "V",
-    "position": "starts_with",
-    "word": "Vanguardia",
-    "definition": "Movimiento artístico e innovador que rompe con los cánones y estilos tradicionales.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "468",
     "letter": "V",
     "position": "starts_with",
     "word": "Vector",
     "definition": "Segmento de recta orientado en el espacio caracterizado por su módulo, dirección y sentido.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "469",
-    "letter": "V",
-    "position": "starts_with",
-    "word": "Velocidad",
-    "definition": "Magnitud física vectorial que expresa la distancia recorrida por un objeto en la unidad de tiempo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "474",
-    "letter": "X",
-    "position": "contains",
-    "word": "Contexto",
-    "definition": "Conjunto de circunstancias espaciales, temporales o culturales que rodean a un acontecimiento o texto.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -12200,71 +11654,11 @@
     ]
   },
   {
-    "id": "844",
-    "letter": "A",
-    "position": "starts_with",
-    "word": "Átomo",
-    "definition": "Unidad elemental de la materia compuesta por protones, neutrones y electrones.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "845",
-    "letter": "C",
-    "position": "starts_with",
-    "word": "Ciberseguridad",
-    "definition": "Conjunto de técnicas y prácticas destinadas a proteger sistemas informáticos y redes de ciberataques.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "846",
     "letter": "E",
     "position": "starts_with",
     "word": "Enzima",
     "definition": "Proteína globular que actúa como catalizador biológico acelerando las reacciones químicas celulares.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "847",
-    "letter": "G",
-    "position": "starts_with",
-    "word": "Genoma",
-    "definition": "Secuencia completa de material genético contenida en los cromosomas de un organismo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "849",
-    "letter": "J",
-    "position": "starts_with",
-    "word": "Juicio",
-    "definition": "Capacidad cognitiva de deliberar y discernir la verdad o proceso judicial ante un tribunal de derecho.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "850",
-    "letter": "J",
-    "position": "starts_with",
-    "word": "JPEG",
-    "definition": "Formato estándar de compresión digital con pérdida comúnmente empleado para almacenar fotografías.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -12284,18 +11678,6 @@
     ]
   },
   {
-    "id": "853",
-    "letter": "U",
-    "position": "starts_with",
-    "word": "Utopía",
-    "definition": "Concepción teórica de un sistema social y político ideal pero considerado irrealizable en la práctica.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1291",
     "letter": "A",
     "position": "starts_with",
@@ -12308,47 +11690,11 @@
     ]
   },
   {
-    "id": "1292",
-    "letter": "A",
-    "position": "starts_with",
-    "word": "Anatomía",
-    "definition": "Ciencia biológica que analiza la estructura, situación, forma y relación de las distintas partes del cuerpo orgánico.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1294",
     "letter": "A",
     "position": "starts_with",
     "word": "Aliteración",
     "definition": "Recurso poético que consiste en la repetición perceptible de un mismo sonido consonántico a lo largo de un verso.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1295",
-    "letter": "A",
-    "position": "starts_with",
-    "word": "Anticuerpo",
-    "definition": "Proteína producida por el sistema inmunitario en respuesta a la presencia de un antígeno extraño invasor.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1303",
-    "letter": "B",
-    "position": "starts_with",
-    "word": "Barómetro",
-    "definition": "Instrumento de medición meteorológica que sirve para registrar la presión atmosférica del aire.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -12392,30 +11738,6 @@
     ]
   },
   {
-    "id": "1315",
-    "letter": "C",
-    "position": "starts_with",
-    "word": "Cartografía",
-    "definition": "Ciencia, arte y técnica ocupada en el trazado, análisis, diseño y estudio sistemático de mapas y globos terráqueos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1316",
-    "letter": "C",
-    "position": "starts_with",
-    "word": "Clorofila",
-    "definition": "Pigmento vegetal verde contenido en los cloroplastos capaz de captar la energía solar para realizar la fotosíntesis.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1317",
     "letter": "C",
     "position": "starts_with",
@@ -12433,18 +11755,6 @@
     "position": "starts_with",
     "word": "Centrifugado",
     "definition": "Procedimiento mecánico que separa sustancias sólidas y líquidas de distinta densidad haciéndolas girar a gran velocidad.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1326",
-    "letter": "D",
-    "position": "starts_with",
-    "word": "Digestión",
-    "definition": "Proceso fisiológico por el cual el organismo descompone y absorbe los nutrientes de los alimentos en el tubo digestivo.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -12512,35 +11822,11 @@
     ]
   },
   {
-    "id": "1340",
-    "letter": "E",
-    "position": "starts_with",
-    "word": "Epicentro",
-    "definition": "Punto de la superficie terrestre situado en la vertical exacta sobre el hipocentro o foco donde se origina un terremoto.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1341",
     "letter": "E",
     "position": "starts_with",
     "word": "Elipse",
     "definition": "Curva geométrica cerrada plana y simétrica en la que la suma de las distancias desde cualquier punto a dos focos es constante.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1342",
-    "letter": "E",
-    "position": "starts_with",
-    "word": "Embrión",
-    "definition": "Organismo animal o vegetal en sus fases iniciales de desarrollo desde la fecundación del cigoto hasta adquirir forma básica.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -12584,18 +11870,6 @@
     ]
   },
   {
-    "id": "1351",
-    "letter": "F",
-    "position": "starts_with",
-    "word": "Fermentación",
-    "definition": "Proceso metabólico anaeróbico catabólico que degrada azúcares por acción de microorganismos como levaduras o bacterias.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1353",
     "letter": "F",
     "position": "starts_with",
@@ -12620,30 +11894,6 @@
     ]
   },
   {
-    "id": "1361",
-    "letter": "G",
-    "position": "starts_with",
-    "word": "Glóbulo",
-    "definition": "Célula suspendida en el plasma sanguíneo, clasificada en eritrocitos transportadores de oxígeno y leucocitos inmunes.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1362",
-    "letter": "G",
-    "position": "starts_with",
-    "word": "Glucosa",
-    "definition": "Monosacárido fundamental soluble en agua que constituye la principal fuente de energía metabólica de las células vivas.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1363",
     "letter": "G",
     "position": "starts_with",
@@ -12661,18 +11911,6 @@
     "position": "starts_with",
     "word": "Gradiente",
     "definition": "Razón de variación que experimenta una magnitud física o química respecto al cambio continuo de distancia espacial.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1365",
-    "letter": "G",
-    "position": "starts_with",
-    "word": "Genocidio",
-    "definition": "Exterminio o eliminación sistemática y planificada de un grupo humano por motivos étnicos, raciales, religiosos o nacionales.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -12728,30 +11966,6 @@
     ]
   },
   {
-    "id": "1376",
-    "letter": "H",
-    "position": "starts_with",
-    "word": "Hemoglobina",
-    "definition": "Proteína globular que contiene hierro en los glóbulos rojos y que fija y transporta el oxígeno por el sistema circulatorio.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1377",
-    "letter": "H",
-    "position": "starts_with",
-    "word": "Hexágono",
-    "definition": "Polígono plano cerrado delimitado por seis lados y seis vértices cuyos ángulos internos suman setecientos veinte grados.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1385",
     "letter": "I",
     "position": "starts_with",
@@ -12788,35 +12002,11 @@
     ]
   },
   {
-    "id": "1388",
-    "letter": "I",
-    "position": "starts_with",
-    "word": "Inflación",
-    "definition": "Proceso económico generalizado y sostenido en el tiempo de elevación de precios que merma el poder adquisitivo del dinero.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1389",
     "letter": "I",
     "position": "starts_with",
     "word": "Incógnita",
     "definition": "Valor o cantidad desconocida dentro de una ecuación o problema que debe deducirse a través de cálculos matemáticos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1390",
-    "letter": "I",
-    "position": "starts_with",
-    "word": "Invertebrado",
-    "definition": "Animal que carece por completo de columna vertebral ósea y de esqueleto interno articulado como los insectos o moluscos.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -12860,30 +12050,6 @@
     ]
   },
   {
-    "id": "1414",
-    "letter": "L",
-    "position": "starts_with",
-    "word": "Líquido",
-    "definition": "Estado de agregación de la materia que presenta volumen constante pero adopta la forma del recipiente que lo contiene.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1415",
-    "letter": "L",
-    "position": "starts_with",
-    "word": "Lente",
-    "definition": "Dispositivo transparente de cristal pulido con dos superficies curvas que refracta la luz para corregir la visión o ampliar imágenes.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1416",
     "letter": "L",
     "position": "starts_with",
@@ -12920,18 +12086,6 @@
     ]
   },
   {
-    "id": "1427",
-    "letter": "M",
-    "position": "starts_with",
-    "word": "Metáfora",
-    "definition": "Figura retórica literaria consistente en trasladar el sentido directo de una palabra a otro figurado por una analogía oculta.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1428",
     "letter": "M",
     "position": "starts_with",
@@ -12944,71 +12098,11 @@
     ]
   },
   {
-    "id": "1429",
-    "letter": "M",
-    "position": "starts_with",
-    "word": "Mutación",
-    "definition": "Alteración accidental y hereditaria en la secuencia de nucleótidos del ADN de un ser vivo que genera variabilidad genética.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1430",
-    "letter": "M",
-    "position": "starts_with",
-    "word": "Masa",
-    "definition": "Propiedad intrínseca de la materia que determina cuantitativamente su inercia y su interacción gravitatoria con otros cuerpos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1431",
-    "letter": "M",
-    "position": "starts_with",
-    "word": "Mineral",
-    "definition": "Sustancia sólida inorgánica de origen natural que posee una composición química definida y una estructura cristalina ordenada.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1432",
     "letter": "M",
     "position": "starts_with",
     "word": "Morfología",
     "definition": "Parte de la gramática que investiga la estructura interna de las palabras, sus lexemas y sus morfemas constitutivos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1441",
-    "letter": "N",
-    "position": "starts_with",
-    "word": "Neolítico",
-    "definition": "Periodo prehistórico de la Edad de Piedra pulimentada en que la humanidad descubrió la agricultura, la ganadería y el sedentarismo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1442",
-    "letter": "N",
-    "position": "starts_with",
-    "word": "Neutrón",
-    "definition": "Partícula subatómica sin carga eléctrica neta situada junto a los protones en el núcleo de casi todos los átomos.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -13052,35 +12146,11 @@
     ]
   },
   {
-    "id": "1454",
-    "letter": "Ñ",
-    "position": "contains",
-    "word": "Niñez",
-    "definition": "Periodo inicial de la vida humana que abarca desde el nacimiento hasta la entrada en la pubertad.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1462",
     "letter": "O",
     "position": "starts_with",
     "word": "Oligarquía",
     "definition": "Sistema político en el cual el poder efectivo de gobierno está concentrado en manos de una minoría privilegiada.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1463",
-    "letter": "O",
-    "position": "starts_with",
-    "word": "Ovíparo",
-    "definition": "Animal cuya reproducción se efectúa mediante la puesta de huevos que eclosionan fuera del cuerpo materno.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -13148,35 +12218,11 @@
     ]
   },
   {
-    "id": "1476",
-    "letter": "P",
-    "position": "starts_with",
-    "word": "Paleolítico",
-    "definition": "Periodo más extenso y antiguo de la Prehistoria en que los homínidos usaban piedras talladas y vivían de la caza.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1477",
     "letter": "P",
     "position": "starts_with",
     "word": "Plaqueta",
     "definition": "Fragmento celular sanguíneo sin núcleo indispensable para la coagulación y reparación de roturas en vasos sanguíneos.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1478",
-    "letter": "P",
-    "position": "starts_with",
-    "word": "Péndulo",
-    "definition": "Sistema físico suspendido de un punto fijo que oscila rítmicamente a un lado y a otro bajo el influjo de la gravedad.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -13244,42 +12290,6 @@
     ]
   },
   {
-    "id": "1502",
-    "letter": "R",
-    "position": "starts_with",
-    "word": "Renacimiento",
-    "definition": "Movimiento cultural y artístico europeo de los siglos XV y XVI que retomó los ideales de la Antigüedad clásica.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1504",
-    "letter": "R",
-    "position": "starts_with",
-    "word": "República",
-    "definition": "Forma de organización del Estado en la que la máxima autoridad es elegida por los ciudadanos o por el parlamento.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1505",
-    "letter": "R",
-    "position": "starts_with",
-    "word": "Radiación",
-    "definition": "Emisión, propagación y transferencia continua de energía en forma de ondas electromagnéticas o partículas subatómicas.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1511",
     "letter": "S",
     "position": "starts_with",
@@ -13316,18 +12326,6 @@
     ]
   },
   {
-    "id": "1515",
-    "letter": "S",
-    "position": "starts_with",
-    "word": "Supernova",
-    "definition": "Explosión estelar cataclísmica y descomunal que destruye una estrella masiva emitiendo un fulgor visible a años luz.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1516",
     "letter": "S",
     "position": "starts_with",
@@ -13345,30 +12343,6 @@
     "position": "starts_with",
     "word": "Tangente",
     "definition": "Línea recta que toca a una curva en un solo punto sin llegar a cortarla en su entorno inmediato.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1523",
-    "letter": "T",
-    "position": "starts_with",
-    "word": "Tejido",
-    "definition": "Conjunto integrado de células semejantes organizadas para desempeñar una función biológica concreta en el organismo.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1524",
-    "letter": "T",
-    "position": "starts_with",
-    "word": "Tipografía",
-    "definition": "Arte, técnica y disciplina que diseña y selecciona familias de tipos de letras para imprimir o mostrar textos legibles.",
     "profile": "adults",
     "isPop": false,
     "also": [
@@ -13412,30 +12386,6 @@
     ]
   },
   {
-    "id": "1535",
-    "letter": "U",
-    "position": "starts_with",
-    "word": "Unicelular",
-    "definition": "Organismo vivo primitivo compuesto en su totalidad por una sola célula independiente como protozoos o bacterias.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1536",
-    "letter": "U",
-    "position": "starts_with",
-    "word": "Uranio",
-    "definition": "Elemento químico metálico radiactivo de elevado peso atómico empleado como combustible nuclear en reactores de energía.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1538",
     "letter": "U",
     "position": "starts_with",
@@ -13448,71 +12398,11 @@
     ]
   },
   {
-    "id": "1547",
-    "letter": "V",
-    "position": "starts_with",
-    "word": "Vertebrado",
-    "definition": "Animal perteneciente al subfilo de los cordados que cuenta con un esqueleto interno articulado y columna vertebral.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1548",
-    "letter": "V",
-    "position": "starts_with",
-    "word": "Variable",
-    "definition": "Magnitud que puede adoptar diferentes valores numéricos dentro de un conjunto o fórmula matemática en álgebra.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1549",
-    "letter": "V",
-    "position": "starts_with",
-    "word": "Verso",
-    "definition": "Cada una de las líneas que componen un poema, sujeta a menudo a una medida silábica y a un ritmo de rima.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1550",
-    "letter": "V",
-    "position": "starts_with",
-    "word": "Vértice",
-    "definition": "Punto geométrico común donde confluyen los dos lados de un ángulo o las aristas de un poliedro.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
     "id": "1551",
     "letter": "V",
     "position": "starts_with",
     "word": "Viscosidad",
     "definition": "Resistencia interna que ofrece un fluido a fluir o deformarse debido al rozamiento entre sus propias moléculas.",
-    "profile": "adults",
-    "isPop": false,
-    "also": [
-      "young"
-    ]
-  },
-  {
-    "id": "1552",
-    "letter": "V",
-    "position": "starts_with",
-    "word": "Vegetación",
-    "definition": "Conjunto total de las plantas y comunidades florales que tapizan de forma natural un territorio o región geográfica.",
     "profile": "adults",
     "isPop": false,
     "also": [
