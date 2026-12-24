@@ -42,6 +42,9 @@ const ADULTS_ERA_WORDS = [
 /** Palabras «formales» de adolescentes que son jerga o referencias propias de su edad. */
 const TEENS_OWN_WORDS = ['Quedada', 'Zona', 'Yate', 'Zombi', 'Instituto']
 
+/** Definiciones de la reserva infantil demasiado de niños pequeños (o de colegio) para adolescentes. */
+const CHILDISH = /cuento|dibujos|minecraft|pok[eé]mon|ninjago|\bni[nñ]os\b|juguete|columpio|recreo|patio/i
+
 /** Ids de adultos con cultura pop aptos para jóvenes (revisados uno a uno; ver README de la propuesta). */
 const ADULTS_POP_TO_YOUNG = [
   502, 512, 517, 518, 519, 525, 537, 531, 543, 560, 561, 565, 568, 570, 572, 586, 598, 600, 605, 615, 617, 621, 627, 628, 647, 648,
@@ -61,6 +64,9 @@ export const RULES: Rule[] = [
   { label: 'Vocabulario formal de adolescentes → jóvenes y adultos', from: 'teens', to: ['young', 'adults'], formal: true, skipDefinition: SCHOOL, skipNames: TEENS_OWN_WORDS },
   { label: 'Vocabulario formal de adultos → jóvenes', from: 'adults', to: ['young'], formal: true, skipDefinition: new RegExp(`${ERA.source}|${SCHOOL.source}`, 'i'), skipNames: ADULTS_ERA_WORDS },
   { label: 'Vocabulario formal de jóvenes → adultos', from: 'young', to: ['adults'], formal: true },
+
+  // ---- Vocabulario cotidiano infantil: baja el nivel de adolescentes sin preguntas de instituto
+  { label: 'Vocabulario cotidiano infantil → adolescentes', from: 'kids', to: ['teens'], formal: true, skipDefinition: new RegExp(`${SCHOOL.source}|${CHILDISH.source}`, 'i') },
 
   // ---- Cultura pop de adultos que los jóvenes conocen (los 90 en adelante y los clásicos)
   { label: 'Cultura pop de adultos → jóvenes', from: 'adults', to: ['young'], ids: ADULTS_POP_TO_YOUNG },

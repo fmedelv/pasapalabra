@@ -61,7 +61,7 @@ npm run validate-bank  # valida el banco de palabras
 
 ## Publicar en GitHub Pages
 
-Cada push a `main` ejecuta `.github/workflows/deploy.yml`, que pasa los tests, construye la web y la publica en `https://tamplix.github.io/pasapalabra/`.
+Cada push a `main` ejecuta `.github/workflows/deploy.yml`, que pasa los tests, construye la web y la publica en `https://fmedelv.github.io/pasapalabra/`.
 
 Configuración única, en GitHub (*Settings* del repositorio): *Pages → Build and deployment → Source*: **GitHub Actions**.
 

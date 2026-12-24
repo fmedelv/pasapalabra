@@ -6,7 +6,10 @@
     "word": "Abeja",
     "definition": "Insecto volador que produce miel y cera en las colmenas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "99",
@@ -15,7 +18,10 @@
     "word": "Acuario",
     "definition": "Recipiente de cristal con agua donde viven peces de colores.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "100",
@@ -24,7 +30,10 @@
     "word": "Almohada",
     "definition": "Funda mullida rellena de plumas o espuma donde apoyamos la cabeza al dormir.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "101",
@@ -33,7 +42,10 @@
     "word": "Arcoíris",
     "definition": "Banda de siete colores que aparece en el cielo cuando llueve y sale el sol.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "102",
@@ -42,7 +54,10 @@
     "word": "Astronauta",
     "definition": "Persona entrenada para viajar al espacio exterior en un cohete.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "103",
@@ -60,7 +75,10 @@
     "word": "Azúcar",
     "definition": "Sustancia blanca y muy dulce que se echa en la leche o los postres.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "105",
@@ -69,7 +87,10 @@
     "word": "Árbitro",
     "definition": "Persona que viste de negro o amarillo y pita las faltas en un partido.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "106",
@@ -78,7 +99,10 @@
     "word": "Balón",
     "definition": "Pelota inflable grande que se usa para jugar al fútbol o baloncesto.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "107",
@@ -87,7 +111,10 @@
     "word": "Bicicleta",
     "definition": "Vehículo de dos ruedas que se mueve al empujar los pedales.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "108",
@@ -105,7 +132,10 @@
     "word": "Botella",
     "definition": "Recipiente de cristal o plástico de cuello estrecho para contener líquidos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "110",
@@ -123,7 +153,10 @@
     "word": "Burbuja",
     "definition": "Esfera transparente de agua y jabón que flota en el aire antes de explotar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "112",
@@ -132,7 +165,10 @@
     "word": "Búho",
     "definition": "Ave nocturna con grandes ojos redondos y plumas que gira la cabeza casi por completo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "113",
@@ -141,7 +177,10 @@
     "word": "Canasta",
     "definition": "Aro con red por el que hay que meter el balón en el baloncesto.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "114",
@@ -150,7 +189,10 @@
     "word": "Caramelo",
     "definition": "Golosina pequeña y dulce envuelta en papel que se chupa o mastica.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "115",
@@ -159,7 +201,10 @@
     "word": "Castillo",
     "definition": "Edificio antiguo con murallas y torres donde vivían reyes y caballeros.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "116",
@@ -168,7 +213,10 @@
     "word": "Cocina",
     "definition": "Habitación de la casa equipada con electrodomésticos donde se preparan las comidas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "117",
@@ -177,7 +225,10 @@
     "word": "Columpio",
     "definition": "Asiento colgado de dos cadenas o cuerdas para balancearse en el parque.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "118",
@@ -208,7 +259,10 @@
     "word": "Dado",
     "definition": "Cubo con puntos del uno al seis que lanzamos en los juegos de mesa como el Parchís.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "121",
@@ -217,7 +271,10 @@
     "word": "Delfín",
     "definition": "Mamífero marino inteligente y simpático al que le gusta dar saltos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "122",
@@ -226,7 +283,10 @@
     "word": "Desayuno",
     "definition": "La primera comida que tomamos por la mañana antes de empezar el día.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "123",
@@ -235,7 +295,10 @@
     "word": "Dibujo",
     "definition": "Imagen hecha con lápices de colores o ceras sobre una hoja de papel.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "124",
@@ -244,7 +307,10 @@
     "word": "Dinosaurio",
     "definition": "Reptil gigante del pasado como el Triceratops o el Velociraptor.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "125",
@@ -253,7 +319,10 @@
     "word": "Dragón",
     "definition": "Criatura legendaria con alas y escamas que echa fuego por la boca.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "126",
@@ -262,7 +331,10 @@
     "word": "Dulce",
     "definition": "Sabor agradable como el de los caramelos, las tartas o la miel.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "127",
@@ -271,7 +343,10 @@
     "word": "Elefante",
     "definition": "Mamífero terrestre gigante con trompa larga y grandes orejas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "128",
@@ -294,7 +369,10 @@
     "word": "Ensalada",
     "definition": "Plato frío de verduras como lechuga, tomate y pepino aliñadas con aceite y sal.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "130",
@@ -321,7 +399,10 @@
     "word": "Espada",
     "definition": "Arma de metal con empuñadura que llevan los caballeros andantes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "133",
@@ -339,7 +420,10 @@
     "word": "Falda",
     "definition": "Prenda de vestir que cuelga desde la cintura hacia abajo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "135",
@@ -348,7 +432,10 @@
     "word": "Fiesta",
     "definition": "Reunión alegre con tarta, música y regalos para celebrar un cumpleaños.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "136",
@@ -375,7 +462,10 @@
     "word": "Fútbol",
     "definition": "Deporte rey jugado con los pies entre dos equipos de once jugadores.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "139",
@@ -384,7 +474,10 @@
     "word": "Galleta",
     "definition": "Pasta dulce y crujiente horneada que solemos mojar en el vaso de leche.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "140",
@@ -411,7 +504,10 @@
     "word": "Girasol",
     "definition": "Planta alta con una flor amarilla grande que gira siguiendo la luz del sol.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "143",
@@ -429,7 +525,10 @@
     "word": "Golosina",
     "definition": "Dulce sabroso que se come por placer como caramelos o regalices.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "145",
@@ -447,7 +546,10 @@
     "word": "Granja",
     "definition": "Lugar en el campo con establos donde se crían animales y se cultivan alimentos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "147",
@@ -456,7 +558,10 @@
     "word": "Guante",
     "definition": "Funda de lana o cuero que cubre la mano para protegerla del frío en invierno.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "148",
@@ -465,7 +570,10 @@
     "word": "Hada",
     "definition": "Criatura mágica con alas de mariposa que suele llevar una varita.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "149",
@@ -474,7 +582,10 @@
     "word": "Helado",
     "definition": "Postre frío y dulce de sabores como fresa, nata o chocolate.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "150",
@@ -483,7 +594,10 @@
     "word": "Helicóptero",
     "definition": "Aparato volador con grandes hélices giratorias en el techo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "151",
@@ -492,7 +606,10 @@
     "word": "Hierba",
     "definition": "Planta pequeña y verde que forma el césped de los jardines y campos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "152",
@@ -501,7 +618,10 @@
     "word": "Hoja",
     "definition": "Parte verde y plana de los árboles que nace en las ramas y cae en otoño.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "153",
@@ -510,7 +630,10 @@
     "word": "Huella",
     "definition": "Marca que deja el pie o la pata de un animal al pisar barro o arena.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "154",
@@ -519,7 +642,10 @@
     "word": "Huerto",
     "definition": "Terreno pequeño donde se cultivan verduras, hortalizas y árboles frutales.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "155",
@@ -528,7 +654,10 @@
     "word": "Hámster",
     "definition": "Pequeño roedor que suele tener una rueda para correr dentro de su jaula.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "156",
@@ -537,7 +666,10 @@
     "word": "Idea",
     "definition": "Pensamiento o plan que se nos ocurre de repente en la cabeza para solucionar algo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "157",
@@ -546,7 +678,10 @@
     "word": "Iglesia",
     "definition": "Templo religioso o edificio con campanario destinado al culto cristiano.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "158",
@@ -555,7 +690,10 @@
     "word": "Iglú",
     "definition": "Casa redonda construida con bloques de hielo compactado.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "159",
@@ -564,7 +702,10 @@
     "word": "Ilusión",
     "definition": "Sentimiento de alegría y entusiasmo por algo bonito que esperamos que ocurra.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "160",
@@ -573,7 +714,10 @@
     "word": "Imán",
     "definition": "Objeto de metal que atrae mágicamente clips y monedas de hierro.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "161",
@@ -582,7 +726,10 @@
     "word": "Insecto",
     "definition": "Pequeño animal invertebrado de seis patas como la hormiga, la mosca o el escarabajo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "162",
@@ -591,7 +738,10 @@
     "word": "Internet",
     "definition": "Red que conecta ordenadores y consolas para ver vídeos o jugar online.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "163",
@@ -618,7 +768,10 @@
     "word": "Jabón",
     "definition": "Sustancia perfumada que hace espuma con el agua y se usa para lavarse las manos y ducharse.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "166",
@@ -627,7 +780,10 @@
     "word": "Jarra",
     "definition": "Recipiente con asa para servir agua, zumo o leche en la mesa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "167",
@@ -636,7 +792,10 @@
     "word": "Jirafa",
     "definition": "Animal de la sabana africana con un larguísimo cuello para comer hojas altas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "168",
@@ -645,7 +804,10 @@
     "word": "Judía",
     "definition": "Legumbre verde o blanca que crece en vainas y se come cocida.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "169",
@@ -654,7 +816,10 @@
     "word": "Jueves",
     "definition": "Día de la semana que va justo entre el miércoles y el viernes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "170",
@@ -663,7 +828,10 @@
     "word": "Juez",
     "definition": "Persona con autoridad que imparte justicia en un tribunal de leyes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "171",
@@ -672,7 +840,10 @@
     "word": "Jugo",
     "definition": "Líquido sustancioso que se extrae de las frutas o carnes al exprimirlas o cocinarlas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "172",
@@ -690,7 +861,10 @@
     "word": "Jungla",
     "definition": "Selva tropical frondosa llena de árboles, monos y plantas exóticas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "174",
@@ -699,7 +873,10 @@
     "word": "Lago",
     "definition": "Gran masa de agua dulce rodeada de tierra por todas partes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "175",
@@ -708,7 +885,10 @@
     "word": "Leche",
     "definition": "Líquido blanco y nutritivo que producen las vacas y que solemos desayunar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "176",
@@ -730,7 +910,10 @@
     "word": "León",
     "definition": "El rey de la selva, felino grande con una gran melena.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "178",
@@ -739,7 +922,10 @@
     "word": "Lobo",
     "definition": "Mamífero salvaje carnívoro parecido a un perro grande que aúlla a la luna.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "179",
@@ -757,7 +943,10 @@
     "word": "Lámpara",
     "definition": "Aparato con bombilla que se enciende para iluminar una habitación.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "181",
@@ -766,7 +955,10 @@
     "word": "Lápiz",
     "definition": "Utensilio de madera con mina de grafito que se afila para escribir y borrar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "182",
@@ -797,7 +989,10 @@
     "word": "Mariposa",
     "definition": "Insecto volador con cuatro alas grandes cubiertas de hermosos colores.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "185",
@@ -806,7 +1001,10 @@
     "word": "Mesa",
     "definition": "Mueble formado por un tablero horizontal sostenido por patas donde comemos o escribimos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "186",
@@ -829,7 +1027,10 @@
     "word": "Mochila",
     "definition": "Bolsa con correas que te cuelgas a la espalda para llevar los libros.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "188",
@@ -847,7 +1048,10 @@
     "word": "Nadar",
     "definition": "Avanzar por el agua moviendo los brazos y las piernas sin tocar el fondo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "190",
@@ -856,7 +1060,10 @@
     "word": "Nariz",
     "definition": "Parte saliente de la cara entre los ojos y la boca que usamos para respirar y oler.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "191",
@@ -865,7 +1072,10 @@
     "word": "Navidad",
     "definition": "Fiesta de diciembre donde se decoran árboles y vienen los Reyes Magos o Papá Noel.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "192",
@@ -874,7 +1084,10 @@
     "word": "Nido",
     "definition": "Construcción de ramas y paja donde las aves ponen sus huevos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "193",
@@ -883,7 +1096,10 @@
     "word": "Nieve",
     "definition": "Agua helada que cae del cielo en forma de copos blancos en invierno.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "194",
@@ -910,7 +1126,10 @@
     "word": "Nuez",
     "definition": "Fruto seco de cáscara marrón muy dura que se parte para comer su semilla interior.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "197",
@@ -928,7 +1147,10 @@
     "word": "Bañador",
     "definition": "Ropa especial que te pones para meterte en la piscina o en el mar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "199",
@@ -937,7 +1159,10 @@
     "word": "Baño",
     "definition": "Habitación de la casa con lavabo, ducha y váter para asearse.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "200",
@@ -982,7 +1207,10 @@
     "word": "Niño",
     "definition": "Persona de corta edad que aún no ha alcanzado la adolescencia.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "205",
@@ -991,7 +1219,10 @@
     "word": "Piña",
     "definition": "Fruta tropical grande con corteza escamosa y penacho de hojas verdes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "206",
@@ -1000,7 +1231,10 @@
     "word": "Piñata",
     "definition": "Figura de cartón rellena de caramelos que se rompe con un palo en fiestas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "207",
@@ -1009,7 +1243,10 @@
     "word": "Océano",
     "definition": "Masa gigantesca de agua salada que cubre la mayor parte de la Tierra.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "208",
@@ -1027,7 +1264,10 @@
     "word": "Oreja",
     "definition": "Parte exterior del oído situada a los lados de la cabeza para escuchar sonidos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "210",
@@ -1036,7 +1276,10 @@
     "word": "Oruga",
     "definition": "Cuerpo alargado y con patitas que luego se transforma en mariposa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "211",
@@ -1045,7 +1288,10 @@
     "word": "Oso",
     "definition": "Mamífero grande de pelo espeso que pasa el invierno durmiendo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "212",
@@ -1054,7 +1300,10 @@
     "word": "Oveja",
     "definition": "Animal de granja que da leche y tiene el cuerpo cubierto de lana rizada.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "213",
@@ -1072,7 +1321,10 @@
     "word": "Película",
     "definition": "Historia contada en imágenes que vemos en el cine comiendo palomitas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "215",
@@ -1081,7 +1333,10 @@
     "word": "Perro",
     "definition": "El mejor amigo del hombre, mamífero doméstico que ladra y mueve la cola.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "216",
@@ -1104,7 +1359,10 @@
     "word": "Pirata",
     "definition": "Navegante con parche en el ojo y loro en el hombro que busca tesoros.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "218",
@@ -1113,7 +1371,10 @@
     "word": "Piscina",
     "definition": "Estanque artificial de agua dulce preparado para bañarse y nadar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "219",
@@ -1122,7 +1383,10 @@
     "word": "Plátano",
     "definition": "Fruta alargada y curvada de piel amarilla que se pela fácilmente con los dedos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "220",
@@ -1131,7 +1395,10 @@
     "word": "Puente",
     "definition": "Construcción que permite cruzar de un lado a otro por encima de un río o barranco.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "221",
@@ -1140,7 +1407,10 @@
     "word": "Pájaro",
     "definition": "Animal con plumas, alas y pico capaz de volar por el aire y cantar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "222",
@@ -1176,7 +1446,10 @@
     "word": "Quince",
     "definition": "El número que viene justo después del catorce.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "226",
@@ -1203,7 +1476,10 @@
     "word": "Rana",
     "definition": "Anfibio verde que salta mucho, come moscas y croa en las charcas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "229",
@@ -1212,7 +1488,10 @@
     "word": "Ratón",
     "definition": "Pequeño roedor gris o pardo con cola larga y bigotes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "230",
@@ -1230,7 +1509,10 @@
     "word": "Regalo",
     "definition": "Objeto empaquetado con un lazo que se entrega a alguien para felicitarle.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "232",
@@ -1239,7 +1521,10 @@
     "word": "Risa",
     "definition": "Sonido y gesto alegre que hacemos cuando algo nos parece muy divertido.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "233",
@@ -1257,7 +1542,10 @@
     "word": "Robot",
     "definition": "Máquina programable que puede moverse y hacer tareas por sí sola.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "235",
@@ -1266,7 +1554,10 @@
     "word": "Silla",
     "definition": "Mueble con asiento y respaldo que sirve para sentarse una persona.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "236",
@@ -1275,7 +1566,10 @@
     "word": "Sirena",
     "definition": "Criatura de leyenda con cuerpo de mujer y cola de pez.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "237",
@@ -1293,7 +1587,10 @@
     "word": "Sombrero",
     "definition": "Prenda con copa y ala redonda que se lleva en la cabeza para protegerse del sol.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "239",
@@ -1316,7 +1613,10 @@
     "word": "Sopa",
     "definition": "Plato de caldo caliente que se toma con cuchara y lleva fideos o verduras.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "241",
@@ -1325,7 +1625,10 @@
     "word": "Submarino",
     "definition": "Barco especial capaz de navegar por debajo del agua del mar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "242",
@@ -1334,7 +1637,10 @@
     "word": "Superhéroe",
     "definition": "Personaje de cómic con superpoderes y capa como Spiderman o Superman.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "243",
@@ -1343,7 +1649,10 @@
     "word": "Tambor",
     "definition": "Instrumento de percusión redondo que se toca golpeando con dos baquetas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "244",
@@ -1352,7 +1661,10 @@
     "word": "Taza",
     "definition": "Recipiente con asa que usamos para beber chocolate caliente, té o leche.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "245",
@@ -1361,7 +1673,10 @@
     "word": "Tesoro",
     "definition": "Cofre lleno de monedas de oro y joyas enterrado en una isla.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "246",
@@ -1370,7 +1685,10 @@
     "word": "Tiburón",
     "definition": "Pez carnívoro del mar con aleta triangular y dientes afilados.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "247",
@@ -1379,7 +1697,10 @@
     "word": "Tigre",
     "definition": "Gran felino salvaje de pelaje naranja con rayas negras que ruge con fuerza.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "248",
@@ -1388,7 +1709,10 @@
     "word": "Tijeras",
     "definition": "Herramienta escolar con dos hojas de metal que sirve para recortar papel.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "249",
@@ -1397,7 +1721,10 @@
     "word": "Tobogán",
     "definition": "Atracción del parque por la que te sientas y te deslizas hacia abajo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "250",
@@ -1406,7 +1733,10 @@
     "word": "Tren",
     "definition": "Medio de transporte compuesto por varios vagones arrastrados por una locomotora sobre raíles.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "251",
@@ -1415,7 +1745,10 @@
     "word": "Unicornio",
     "definition": "Animal mágico con cuerpo de caballo blanco y un cuerno en la frente.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "252",
@@ -1442,7 +1775,10 @@
     "word": "Urano",
     "definition": "Séptimo planeta del sistema solar, de color azul verdoso y muy frío.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "255",
@@ -1451,7 +1787,10 @@
     "word": "Uva",
     "definition": "Fruta pequeña y redonda que crece en racimos y se come en Nochevieja.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "256",
@@ -1460,7 +1799,10 @@
     "word": "Uña",
     "definition": "Capa córnea dura que cubre el extremo superior de los dedos de pies y manos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "257",
@@ -1469,7 +1811,10 @@
     "word": "Útil",
     "definition": "Que sirve para algo beneficioso o que facilita hacer un trabajo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "258",
@@ -1478,7 +1823,10 @@
     "word": "Vaca",
     "definition": "Mamífero rumiante de granja que come hierba, muge y produce leche.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "259",
@@ -1496,7 +1844,10 @@
     "word": "Vampiro",
     "definition": "Monstruo de leyenda con colmillos que se transforma en murciélago.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "261",
@@ -1505,7 +1856,10 @@
     "word": "Verde",
     "definition": "El color del césped fresco, de las ranas y de las hojas de los árboles.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "262",
@@ -1532,7 +1886,10 @@
     "word": "Volcán",
     "definition": "Montaña con una abertura por donde sale lava ardiendo y humo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "265",
@@ -1541,7 +1898,10 @@
     "word": "Boxeo",
     "definition": "Deporte de combate donde los participantes llevan guantes grandes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "266",
@@ -1559,7 +1919,10 @@
     "word": "Extintor",
     "definition": "Aparato rojo con una boquilla que echa espuma para apagar fuegos pequeños.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "268",
@@ -1568,7 +1931,10 @@
     "word": "Galaxia",
     "definition": "Agrupación inmensa de miles de millones de estrellas y planetas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "269",
@@ -1586,7 +1952,10 @@
     "word": "Taxista",
     "definition": "Persona que conduce un coche público para llevar pasajeros de un lugar a otro.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "271",
@@ -1604,7 +1973,10 @@
     "word": "Yelmo",
     "definition": "Casco de metal con visera que protegía la cabeza de los caballeros medievales.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "273",
@@ -1631,7 +2003,10 @@
     "word": "Yogur",
     "definition": "Postre cremoso lácteo que se come con cuchara.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "276",
@@ -1649,7 +2024,10 @@
     "word": "Zanahoria",
     "definition": "Verdura alargada y naranja que es la comida favorita de los conejos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "278",
@@ -1667,7 +2045,10 @@
     "word": "Zapatos",
     "definition": "Calzado que nos ponemos en los pies para salir a la calle.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "280",
@@ -2165,7 +2546,10 @@
     "word": "Ardilla",
     "definition": "Pequeño roedor de cola larga y peluda que trepa a los árboles y come piñones y bellotas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "795",
@@ -2174,7 +2558,10 @@
     "word": "Alienígena",
     "definition": "Ser vivo originario de un planeta diferente a la Tierra en historias de ciencia ficción.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "796",
@@ -2196,7 +2583,10 @@
     "word": "Bufanda",
     "definition": "Prenda de lana larga que se enrolla al cuello en invierno para protegerse del frío.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "798",
@@ -2205,7 +2595,10 @@
     "word": "Brócoli",
     "definition": "Verdura verde con forma de pequeños arbolitos que se come cocida o al vapor.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "799",
@@ -2214,7 +2607,10 @@
     "word": "Canguro",
     "definition": "Mamífero de Australia que se desplaza dando grandes saltos y lleva a su cría en una bolsa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "800",
@@ -2245,7 +2641,10 @@
     "word": "Disfraz",
     "definition": "Vestimenta especial que se pone una persona para parecer un monstruo, héroe o princesa en Carnaval.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "803",
@@ -2254,7 +2653,10 @@
     "word": "Dormitorio",
     "definition": "Habitación de la casa destinada a descansar donde está la cama y el armario.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "804",
@@ -2263,7 +2665,10 @@
     "word": "Erizo",
     "definition": "Pequeño mamífero terrestre cubierto de púas afiladas que se enrolla en bola cuando se asusta.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "805",
@@ -2272,7 +2677,10 @@
     "word": "Estuche",
     "definition": "Funda con cremallera que se guarda en la mochila para llevar lápices, gomas y sacapuntas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "806",
@@ -2294,7 +2702,10 @@
     "word": "Foca",
     "definition": "Animal marino adaptado a nadar en aguas frías con aletas y abundante grasa bajo la piel.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "808",
@@ -2303,7 +2714,10 @@
     "word": "Fresa",
     "definition": "Fruta pequeña de color rojo intenso con pequeñas semillas en la piel y sabor dulce.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "809",
@@ -2312,7 +2726,10 @@
     "word": "Faro",
     "definition": "Torre alta situada en la costa que emite una luz giratoria para orientar a los barcos de noche.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "810",
@@ -2321,7 +2738,10 @@
     "word": "Gorila",
     "definition": "El primate más grande del mundo que habita en las selvas de África central.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "811",
@@ -2330,7 +2750,10 @@
     "word": "Guitarra",
     "definition": "Instrumento musical con caja de madera y seis cuerdas que se tocan con los dedos o púa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "812",
@@ -2339,7 +2762,10 @@
     "word": "Grúa",
     "definition": "Máquina grande y pesada con un brazo metálico largo que eleva cargas en las obras.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "813",
@@ -2348,7 +2774,10 @@
     "word": "Hipopótamo",
     "definition": "Gran mamífero africano semiacuático que pasa el día sumergido en ríos y lagos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "814",
@@ -2357,7 +2786,10 @@
     "word": "Huevo",
     "definition": "Cuerpo ovalado con cáscara dura que ponen las aves y del cual nacen sus polluelos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "815",
@@ -2375,7 +2807,10 @@
     "word": "Iguana",
     "definition": "Reptil herbívoro de color verde brillante con escamas y cresta dorsal que toma el sol.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "817",
@@ -2384,7 +2819,10 @@
     "word": "Jaguar",
     "definition": "Gran felino americano de pelaje amarillo con manchas negras y mordida muy potente.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "818",
@@ -2393,7 +2831,10 @@
     "word": "Judo",
     "definition": "Arte marcial tradicional japonés donde se derriba al oponente sobre un tatami sin golpes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "819",
@@ -2402,7 +2843,10 @@
     "word": "Jamón",
     "definition": "Alimento curado muy popular obtenido de las patas traseras del cerdo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "820",
@@ -2411,7 +2855,10 @@
     "word": "Lince",
     "definition": "Felino salvaje de orejas puntiagudas acabadas en pincel de pelos que vive en los montes ibéricos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "821",
@@ -2420,7 +2867,10 @@
     "word": "Linterna",
     "definition": "Aparato portátil a pilas que proyecta un haz de luz en la oscuridad.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "822",
@@ -2429,7 +2879,10 @@
     "word": "Mantequilla",
     "definition": "Producto lácteo cremoso y amarillo que se unta en las tostadas de pan.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "823",
@@ -2452,7 +2905,10 @@
     "word": "Museo",
     "definition": "Edificio donde se guardan y exhiben cuadros, esculturas o esqueletos de dinosaurios.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "825",
@@ -2461,7 +2917,10 @@
     "word": "Naranja",
     "definition": "Fruta cítrica redonda de color anaranjado y jugo dulce con vitamina C.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "826",
@@ -2470,7 +2929,10 @@
     "word": "Narval",
     "definition": "Cetáceo del Ártico conocido como el unicornio del mar por su largo colmillo espiralado.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "827",
@@ -2488,7 +2950,10 @@
     "word": "Ostra",
     "definition": "Molusco marino con dos conchas duras que en ocasiones produce perlas brillantes en su interior.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "829",
@@ -2497,7 +2962,10 @@
     "word": "Pingüino",
     "definition": "Ave marina marina de plumaje blanco y negro que no puede volar pero nada con gran agilidad en aguas heladas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "830",
@@ -2506,7 +2974,10 @@
     "word": "Puzle",
     "definition": "Juego de habilidad consistente en encajar piezas de cartón para reconstruir una imagen completa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "831",
@@ -2524,7 +2995,10 @@
     "word": "Quesadilla",
     "definition": "Tortilla de maíz o trigo doblada rellena de queso fundido típica de la comida mexicana.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "833",
@@ -2533,7 +3007,10 @@
     "word": "Quitasol",
     "definition": "Sombrilla grande que se clava en la arena de la playa para dar sombra.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "834",
@@ -2542,7 +3019,10 @@
     "word": "Rinoceronte",
     "definition": "Gran mamífero herbívoro de piel muy gruesa con uno o dos cuernos sobre la nariz.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "835",
@@ -2551,7 +3031,10 @@
     "word": "Rayo",
     "definition": "Descarga eléctrica natural y luminosa producida entre las nubes durante una tormenta.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "836",
@@ -2560,7 +3043,10 @@
     "word": "Semáforo",
     "definition": "Poste con luces verde, amarilla y roja que regula el tráfico de coches y peatones.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "837",
@@ -2569,7 +3055,10 @@
     "word": "Telescopio",
     "definition": "Tubo con lentes especiales que se usa para observar de cerca la Luna, los planetas y las estrellas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "838",
@@ -2578,7 +3067,10 @@
     "word": "Tortuga",
     "definition": "Reptil de movimientos lentos protegido por un caparazón rígido que esconde su cabeza.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "839",
@@ -2587,7 +3079,10 @@
     "word": "Violín",
     "definition": "Instrumento de cuerda frotada con arco que se apoya en el hombro y bajo la barbilla.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "840",
@@ -2596,7 +3091,10 @@
     "word": "Voleibol",
     "definition": "Deporte jugado con una red alta en el que se pasa el balón con las manos sin que toque el suelo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "841",
@@ -2605,7 +3103,10 @@
     "word": "Xilófono",
     "definition": "Instrumento musical con láminas de madera o metal ordenadas por tamaños que suenan al golpearlas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "842",
@@ -2614,7 +3115,10 @@
     "word": "Auxilio",
     "definition": "Señal o grito de socorro pidiendo ayuda urgente ante una situación de peligro.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "843",
@@ -2623,7 +3127,10 @@
     "word": "Zorro",
     "definition": "Animal carnívoro de pelaje rojizo y cola espesa conocido por su gran inteligencia.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "863",
@@ -2746,7 +3253,10 @@
     "word": "Águila",
     "definition": "Ave rapaz de vuelo majestuoso, vista prodigiosa y garras afiladas que vive en montañas altas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "874",
@@ -2755,7 +3265,10 @@
     "word": "Avellana",
     "definition": "Fruto seco comestible de cáscara leñosa y redonda con el que se elaboran cremas de chocolate.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "875",
@@ -2764,7 +3277,10 @@
     "word": "Acantilado",
     "definition": "Terreno rocoso cortado verticalmente y a gran altura sobre las olas de la orilla marina.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "876",
@@ -2782,7 +3298,10 @@
     "word": "Arcilla",
     "definition": "Tierra blanda y moldeable que se endurece al cocerse en el horno para hacer platos y jarrones.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "878",
@@ -2791,7 +3310,10 @@
     "word": "Arado",
     "definition": "Herramienta agrícola que remueve y abre surcos en la tierra de cultivo antes de sembrar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "879",
@@ -2800,7 +3322,10 @@
     "word": "Ancla",
     "definition": "Pieza pesada de hierro unida a una cadena que se echa al fondo del mar para sujetar el barco.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "880",
@@ -2809,7 +3334,10 @@
     "word": "Albaricoque",
     "definition": "Fruta dulce y carnosa parecida a un melocotón pequeño de piel anaranjada aterciopelada.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "881",
@@ -2818,7 +3346,10 @@
     "word": "Avispa",
     "definition": "Insecto volador provisto de rayas amarillas y negras con un aguijón punzante en la cola.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "882",
@@ -2827,7 +3358,10 @@
     "word": "Almeja",
     "definition": "Molusco bivalvo de conchas rayadas que vive enterrado bajo la arena húmeda de la playa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "883",
@@ -2947,7 +3481,10 @@
     "word": "Balsa",
     "definition": "Plataforma flotante construida con maderos o cañas unidas para navegar por ríos calmados.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "893",
@@ -2956,7 +3493,10 @@
     "word": "Babosa",
     "definition": "Molusco terrestre de cuerpo alargado y húmedo parecido al caracol pero sin concha visible.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "894",
@@ -2965,7 +3505,10 @@
     "word": "Barandilla",
     "definition": "Pasamanos sostenido por barrotes en los bordes de balcones y escaleras para no caerse.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "895",
@@ -2974,7 +3517,10 @@
     "word": "Billetera",
     "definition": "Cartera de bolsillo pequeña de tela o cuero donde los adultos guardan monedas y billetes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "896",
@@ -2983,7 +3529,10 @@
     "word": "Bellota",
     "definition": "Fruto de piel lisa con casquete leñoso que dan encinas y robles y que comen los jabalíes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "897",
@@ -2992,7 +3541,10 @@
     "word": "Bigote",
     "definition": "Hilera de pelos que crece sobre el labio superior de algunos hombres o alrededor del hocico felino.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "898",
@@ -3001,7 +3553,10 @@
     "word": "Bombilla",
     "definition": "Globo de cristal con un filamento que emite luz eléctrica cuando se pulsa el interruptor.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "899",
@@ -3010,7 +3565,10 @@
     "word": "Bandera",
     "definition": "Trozo de tela rectangular con franjas y escudos de colores que representa a un país o club.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "900",
@@ -3019,7 +3577,10 @@
     "word": "Botijo",
     "definition": "Recipiente tradicional de barro cocido con asa y pitorro que mantiene el agua fresca en verano.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "901",
@@ -3028,7 +3589,10 @@
     "word": "Ballesta",
     "definition": "Arma antigua compuesta por un arco de metal montado sobre una culata que dispara flechas cortas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "902",
@@ -3136,7 +3700,10 @@
     "word": "Carretilla",
     "definition": "Pequeño vehículo manual de una sola rueda con dos varas para transportar tierra y escombros.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "911",
@@ -3145,7 +3712,10 @@
     "word": "Coliflor",
     "definition": "Hortaliza de huerta de hojas verdes con una gran masa central blanca y compacta que se cocina.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "912",
@@ -3154,7 +3724,10 @@
     "word": "Calamar",
     "definition": "Molusco marino provisto de diez tentáculos y una bolsa de tinta oscura que expulsa al huir.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "913",
@@ -3163,7 +3736,10 @@
     "word": "Campana",
     "definition": "Instrumento metálico cóncavo con badajo que produce sonido solemne en las torres de las iglesias.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "914",
@@ -3172,7 +3748,10 @@
     "word": "Caracol",
     "definition": "Molusco terrestre que lleva una concha en espiral a cuestas y saca sus pequeños cuernos al sol.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "915",
@@ -3181,7 +3760,10 @@
     "word": "Cohete",
     "definition": "Vehículo espacial propulsado por motores de gran potencia que despega rumbo a las estrellas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "916",
@@ -3190,7 +3772,10 @@
     "word": "Corona",
     "definition": "Aro de oro enriquecido con pedrería brillante que llevan los reyes y reinas sobre la cabeza.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "917",
@@ -3199,7 +3784,10 @@
     "word": "Circo",
     "definition": "Espectáculo itinerante celebrado bajo una carpa redonda con payasos, acróbatas y malabaristas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "918",
@@ -3217,7 +3805,10 @@
     "word": "Cangrejo",
     "definition": "Crustáceo marino protegido por caparazón duro que camina de lado y tiene dos pinzas delanteras.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "920",
@@ -3346,7 +3937,10 @@
     "word": "Delantal",
     "definition": "Prenda protectora de tela que se ata a la cintura o cuello para no mancharse al cocinar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "930",
@@ -3355,7 +3949,10 @@
     "word": "Dedal",
     "definition": "Pequeña cápsula de metal o plástico con hoyuelos que protege el dedo al empujar la aguja al coser.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "931",
@@ -3364,7 +3961,10 @@
     "word": "Dentista",
     "definition": "Médico especialista dedicado a cuidar, empastar y limpiar la salud de nuestros dientes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "932",
@@ -3373,7 +3973,10 @@
     "word": "Desván",
     "definition": "Parte más alta de la casa situada inmediatamente bajo el tejado donde se guardan trastos viejos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "933",
@@ -3391,7 +3994,10 @@
     "word": "Duna",
     "definition": "Colina cambiante de arena fina modelada y desplazada por el viento en el desierto o la playa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "935",
@@ -3400,7 +4006,10 @@
     "word": "Dardo",
     "definition": "Pequeña flecha ligera terminada en punta fina que se lanza a mano contra una diana de corcho.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "936",
@@ -3409,7 +4018,10 @@
     "word": "Dátil",
     "definition": "Fruto alargado, dulce y arrugado de color marrón oscuro que nace en racimos de las palmeras.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "937",
@@ -3485,7 +4097,10 @@
     "word": "Embudo",
     "definition": "Utensilio cónico terminado en tubo estrecho que sirve para trasvasar líquidos sin derramarlos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "944",
@@ -3494,7 +4109,10 @@
     "word": "Esqueleto",
     "definition": "Conjunto armónico de todos los huesos que sostiene el cuerpo humano y de animales vertebrados.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "945",
@@ -3503,7 +4121,10 @@
     "word": "Espantapájaros",
     "definition": "Muñeco relleno de paja vestido con ropas viejas colocado en los sembrados para ahuyentar aves.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "946",
@@ -3512,7 +4133,10 @@
     "word": "Estanque",
     "definition": "Poza artificial o pequeña balsa de agua poco profunda donde nadan patos y peces de colores.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "947",
@@ -3521,7 +4145,10 @@
     "word": "Escoba",
     "definition": "Herramienta de limpieza formada por un manojo de fibras o cerdas atadas al extremo de un palo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "948",
@@ -3530,7 +4157,10 @@
     "word": "Escalera",
     "definition": "Serie sucesiva de peldaños que comunica dos niveles distintos para subir y bajar a pie.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "949",
@@ -3539,7 +4169,10 @@
     "word": "Escurridor",
     "definition": "Recipiente perforado con múltiples agujeros que se utiliza en la cocina para colar la pasta.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "950",
@@ -3548,7 +4181,10 @@
     "word": "Esmalte",
     "definition": "Capa dura y brillante que recubre los dientes protegiéndolos del desgaste y de las caries.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "951",
@@ -3557,7 +4193,10 @@
     "word": "Esponja",
     "definition": "Masa flexible llena de poros absorbentes que se utiliza mojada para frotarse y enjabonarse en el baño.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "952",
@@ -3678,7 +4317,10 @@
     "word": "Flan",
     "definition": "Postre tradicional cocido al baño maría a base de huevos, leche y azúcar con caramelo líquido.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "962",
@@ -3687,7 +4329,10 @@
     "word": "Farmacia",
     "definition": "Establecimiento sanitario donde se dispensan medicamentos y productos de salud.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "963",
@@ -3696,7 +4341,10 @@
     "word": "Flamenco",
     "definition": "Ave zancuda alta de patas delgadas y plumaje rosado que suele descansar parada sobre una sola pata.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "964",
@@ -3705,7 +4353,10 @@
     "word": "Fuelle",
     "definition": "Aparato flexible que se comprime y ensancha para expulsar aire y avivar las brasas del fuego.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "965",
@@ -3714,7 +4365,10 @@
     "word": "Fosil",
     "definition": "Resto mineralizado petrificado de un organismo vegetal o animal que vivió en eras geológicas remotas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "966",
@@ -3723,7 +4377,10 @@
     "word": "Farola",
     "definition": "Poste de hierro con una linterna o bombilla en lo alto que alumbra las aceras durante la noche.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "967",
@@ -3732,7 +4389,10 @@
     "word": "Ferrocarril",
     "definition": "Vía formada por dos carriles metálicos paralelos por donde ruedan los trenes y tranvías.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "968",
@@ -3741,7 +4401,10 @@
     "word": "Fuente",
     "definition": "Caño o surtidor por el que brota agua para beber o decorar plazas y jardines públicos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "969",
@@ -3750,7 +4413,10 @@
     "word": "Frutero",
     "definition": "Recipiente de cristal, madera o metal que se coloca en la mesa para guardar piezas de fruta.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "970",
@@ -3759,7 +4425,10 @@
     "word": "Fardo",
     "definition": "Paquete grande y apretado de paja, heno o ropa envuelto para facilitar su traslado.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "971",
@@ -3891,7 +4560,10 @@
     "word": "Galpón",
     "definition": "Cobertizo amplio de tejado ligero usado en fincas campestres para guardar aperos o ganado.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "982",
@@ -3900,7 +4572,10 @@
     "word": "Gusano",
     "definition": "Animal invertebrado blando, alargado y sin patas que repta lentamente excavando tierra húmeda.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "983",
@@ -3909,7 +4584,10 @@
     "word": "Garbanzo",
     "definition": "Legumbre esférica y amarillenta muy cultivada en España que se consume cocida en el cocido.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "984",
@@ -3918,7 +4596,10 @@
     "word": "Granada",
     "definition": "Fruta otoñal de cáscara dura que encierra en su interior multitud de granos rojos jugosos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "985",
@@ -3927,7 +4608,10 @@
     "word": "Gavilán",
     "definition": "Ave rapaz diurna veloz y ágil de pico curvo que caza pájaros pequeños y ratones de campo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "986",
@@ -3936,7 +4620,10 @@
     "word": "Grillo",
     "definition": "Insecto saltador de color pardo o negro cuyos machos emiten un chirrido estridente frotando sus alas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "987",
@@ -3945,7 +4632,10 @@
     "word": "Gotero",
     "definition": "Tubito de cristal o plástico con pera de goma que permite extraer y verter líquidos gota a gota.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "988",
@@ -3954,7 +4644,10 @@
     "word": "Granero",
     "definition": "Construcción o habitación amplia de una hacienda agrícola donde se almacenan granos de trigo o maíz.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "989",
@@ -3963,7 +4656,10 @@
     "word": "Gominola",
     "definition": "Golosina tierna y elástica elaborada con gelatina dulce con sabores a frutas variadas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "990",
@@ -4083,7 +4779,10 @@
     "word": "Herradura",
     "definition": "Pieza de hierro curvada en forma de U que se clava en los cascos de los caballos para protegerlos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1000",
@@ -4092,7 +4791,10 @@
     "word": "Hacha",
     "definition": "Herramienta de corte formada por una hoja afilada de hierro asegurada a un mango de madera.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1001",
@@ -4101,7 +4803,10 @@
     "word": "Hormiga",
     "definition": "Insecto himenóptero muy laborioso que vive en colonias subterráneas organizadas llamadas hormigueros.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1002",
@@ -4110,7 +4815,10 @@
     "word": "Huracán",
     "definition": "Viento extraordinariamente violento y destructivo que gira en grandes círculos acompañado de tormentas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1003",
@@ -4119,7 +4827,10 @@
     "word": "Hélice",
     "definition": "Dispositivo con aspas giratorias que impulsa hacia adelante a barcos, helicópteros y aviones.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1004",
@@ -4128,7 +4839,10 @@
     "word": "Hoguera",
     "definition": "Fuego encendido al aire libre en el suelo con leña seca para calentarse o celebrar la noche de San Juan.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1005",
@@ -4137,7 +4851,10 @@
     "word": "Hilo",
     "definition": "Hebra muy delgada y larga de algodón, lino o seda que se pasa por el ojo de una aguja para coser.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1006",
@@ -4146,7 +4863,10 @@
     "word": "Hojaldre",
     "definition": "Masa crujiente de harina y mantequilla que forma hojas superpuestas muy finas al hornearse.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1007",
@@ -4155,7 +4875,10 @@
     "word": "Hiena",
     "definition": "Mamífero carnívoro manchado de África que emite un aullido característico parecido a una risa humana.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1008",
@@ -4274,7 +4997,10 @@
     "word": "Imperdible",
     "definition": "Alfiler doblado sobre sí mismo con un capuchón que sujeta telas evitando pinchazos accidentales.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1018",
@@ -4283,7 +5009,10 @@
     "word": "Imprenta",
     "definition": "Taller o máquina que permite reproducir masivamente textos e ilustraciones en libros de papel.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1019",
@@ -4292,7 +5021,10 @@
     "word": "Invernadero",
     "definition": "Recinto cerrado con paredes transparentes de cristal o plástico para cultivar plantas al resguardo del frío.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1020",
@@ -4301,7 +5033,10 @@
     "word": "Inspector",
     "definition": "Agente policial que examina pistas con lupa y toma declaración para resolver un enigma o robo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1021",
@@ -4310,7 +5045,10 @@
     "word": "Incendio",
     "definition": "Gran fuego descontrolado que arrasa bosques, pastizales o edificios destruyendo lo que halla a su paso.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1022",
@@ -4319,7 +5057,10 @@
     "word": "Índice",
     "definition": "Dedo de la mano situado junto al pulgar que utilizamos naturalmente para señalar las cosas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1023",
@@ -4328,7 +5069,10 @@
     "word": "Inyección",
     "definition": "Introducción a presión de un líquido medicinal en el cuerpo mediante una jeringuilla con aguja.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1024",
@@ -4453,7 +5197,10 @@
     "word": "Jinete",
     "definition": "Persona hábil que monta a caballo llevando las riendas con soltura sobre la montura.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1034",
@@ -4462,7 +5209,10 @@
     "word": "Jabalí",
     "definition": "Mamífero salvaje pariente del cerdo cubierto de cerdas oscuras con colmillos salientes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1035",
@@ -4471,7 +5221,10 @@
     "word": "Jarabe",
     "definition": "Líquido medicinal espeso y azucarado que los padres dan con cuchara para calmar la tos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1036",
@@ -4489,7 +5242,10 @@
     "word": "Jalea",
     "definition": "Conserva dulce y transparente elaborada con zumo filtrado de frutas cocido con azúcar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1038",
@@ -4498,7 +5254,10 @@
     "word": "Jaula",
     "definition": "Estructura formada con barrotes metálicos estrechos donde se mantienen canarios o periquitos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1039",
@@ -4620,7 +5379,10 @@
     "word": "Leopardo",
     "definition": "Gran felino carnívoro de excelente vista que trepa árboles con sus presas y tiene manchas redondeadas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1049",
@@ -4629,7 +5391,10 @@
     "word": "Lagartija",
     "definition": "Pequeño reptil muy ágil de cuerpo alargado y cola quebradiza que toma el sol en las paredes de piedra.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1050",
@@ -4638,7 +5403,10 @@
     "word": "Ladrillo",
     "definition": "Bloque rectangular de barro cocido empleado en la albañilería para levantar tabiques y muros.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1051",
@@ -4647,7 +5415,10 @@
     "word": "Langosta",
     "definition": "Gran crustáceo marino de carne muy valorada provisto de largas antenas y caparazón espinoso.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1052",
@@ -4656,7 +5427,10 @@
     "word": "Limón",
     "definition": "Fruta cítrica redonda de piel amarilla muy ácida que se usa para dar sabor a refrescos y ensaladas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1053",
@@ -4665,7 +5439,10 @@
     "word": "Lupa",
     "definition": "Lente convexa montada en un aro con mango que amplía la imagen de los objetos pequeños.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1054",
@@ -4674,7 +5451,10 @@
     "word": "Lazo",
     "definition": "Adorno formado por una cinta de tela anudada con dos bucles que se coloca en regalos o coletas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1055",
@@ -4683,7 +5463,10 @@
     "word": "Llavero",
     "definition": "Aro o pequeña cadena de metal donde se ensartan y guardan ordenadas las llaves de casa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1056",
@@ -4692,7 +5475,10 @@
     "word": "Lona",
     "definition": "Tela de algodón o cáñamo muy gruesa y resistente al agua que sirve para toldos y tiendas de campaña.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1057",
@@ -4701,7 +5487,10 @@
     "word": "Lomo",
     "definition": "Parte superior de la espalda de los animales cuadrúpedos o pieza de carne tierna del cerdo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1058",
@@ -4816,7 +5605,10 @@
     "word": "Martillo",
     "definition": "Herramienta manual con cabeza de acero y mango que se utiliza para golpear y clavar clavos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1067",
@@ -4825,7 +5617,10 @@
     "word": "Molino",
     "definition": "Máquina movida por el viento o el agua con grandes aspas que muele granos de trigo para sacar harina.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1068",
@@ -4834,7 +5629,10 @@
     "word": "Maleta",
     "definition": "Caja provista de asa y ruedas que se utiliza para empacar ropa cuando salimos de viaje.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1069",
@@ -4843,7 +5641,10 @@
     "word": "Medusa",
     "definition": "Animal marino transparente de cuerpo acampanado y tentáculos venenosos que flotan en el agua.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1070",
@@ -4852,7 +5653,10 @@
     "word": "Mármol",
     "definition": "Roca dura y compacta de brillo fino que los escultores tallan para esculpir estatuas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1071",
@@ -4861,7 +5665,10 @@
     "word": "Menta",
     "definition": "Planta aromática silvestre de hojas verdes con un sabor refrescante usada en chicles e infusiones.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1072",
@@ -4870,7 +5677,10 @@
     "word": "Melocotón",
     "definition": "Fruta carnosa y jugosa de carne dulce amarilla y piel cubierta por una fina pelusa aterciopelada.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1073",
@@ -4879,7 +5689,10 @@
     "word": "Muérdago",
     "definition": "Planta parásita de bayas blancas que crece en las ramas de los robles tradicional de la Navidad.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1074",
@@ -4888,7 +5701,10 @@
     "word": "Maceta",
     "definition": "Recipiente de barro cocido o plástico con agujeros en la base donde se plantan flores y geranios.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1075",
@@ -4897,7 +5713,10 @@
     "word": "Medalla",
     "definition": "Pieza circular de metal grabada que se cuelga al cuello para premiar al vencedor en una carrera.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1076",
@@ -5019,7 +5838,10 @@
     "word": "Nevera",
     "definition": "Electrodoméstico con motor de frío que conserva alimentos frescos y bebidas a baja temperatura.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1086",
@@ -5028,7 +5850,10 @@
     "word": "Nutria",
     "definition": "Mamífero acuático simpático de pelaje denso y patas palmeadas que nada boca arriba en los ríos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1087",
@@ -5037,7 +5862,10 @@
     "word": "Navaja",
     "definition": "Cuchillo de bolsillo cuya hoja de acero gira sobre un eje y se guarda plegada en el mango.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1088",
@@ -5046,7 +5874,10 @@
     "word": "Náufrago",
     "definition": "Persona que sobrevive al hundimiento de un barco y queda varada en una isla solitaria.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1089",
@@ -5055,7 +5886,10 @@
     "word": "Nogal",
     "definition": "Árbol corpulento de copa ancha y madera fina cuyo fruto comestible de cáscara dura es la nuez.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1090",
@@ -5064,7 +5898,10 @@
     "word": "Neblina",
     "definition": "Masa densa de vapor de agua en el suelo que reduce la visibilidad en las mañanas de invierno.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1091",
@@ -5073,7 +5910,10 @@
     "word": "Néctar",
     "definition": "Jugo dulce azucarado producido por las flores que beben las mariposas y recolectan las abejas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1092",
@@ -5082,7 +5922,10 @@
     "word": "Nudo",
     "definition": "Lazo apretado que se hace cruzando los extremos de una cuerda o de los cordones de las zapatillas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1093",
@@ -5091,7 +5934,10 @@
     "word": "Nácar",
     "definition": "Capa interior dura y brillante con reflejos irisados que tapiza las conchas de algunas ostras.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1094",
@@ -5199,7 +6045,10 @@
     "word": "Daño",
     "definition": "Dolor, herida o perjuicio que sufre una persona o animal tras una caída o accidente.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1104",
@@ -5208,7 +6057,10 @@
     "word": "Caña",
     "definition": "Tallo hueco y nudoso de plantas de ribera con el que se fabrican varas para pescar truchas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1105",
@@ -5217,7 +6069,10 @@
     "word": "Telaraña",
     "definition": "Red fina y pegajosa tejida con hilos de seda que construyen las arañas para atrapar moscas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1106",
@@ -5244,7 +6099,10 @@
     "word": "Arañazo",
     "definition": "Marca o herida superficial que dejan las uñas de un gato o las espinas de una zarza en la piel.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1109",
@@ -5365,7 +6223,10 @@
     "word": "Orquesta",
     "definition": "Gran conjunto de músicos con violines, trompetas y timbales dirigidos por un director con batuta.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1119",
@@ -5374,7 +6235,10 @@
     "word": "Olivo",
     "definition": "Árbol rústico mediterráneo de tronco retorcido de cuyas aceitunas se extrae el aceite de oliva.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1120",
@@ -5383,7 +6247,10 @@
     "word": "Olla",
     "definition": "Recipiente hondo de metal con dos asas y tapadera que se coloca al fuego para hervir guisos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1121",
@@ -5392,7 +6259,10 @@
     "word": "Órgano",
     "definition": "Instrumento musical de gran tamaño con tubos de viento y teclado propio de las catedrales.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1122",
@@ -5401,7 +6271,10 @@
     "word": "Orilla",
     "definition": "Línea límite de tierra que toca y bordea las aguas de un río, lago o mar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1123",
@@ -5540,7 +6413,10 @@
     "word": "Paraguas",
     "definition": "Armazón plegable de varillas con tela impermeable que abrimos sobre la cabeza al llover.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1134",
@@ -5549,7 +6425,10 @@
     "word": "Pantera",
     "definition": "Gran felino carnívoro de pelaje negro brillante que caza al acecho en la selva.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1135",
@@ -5558,7 +6437,10 @@
     "word": "Paleta",
     "definition": "Tabla pequeña con un orificio para el pulgar donde el pintor coloca y mezcla sus pinturas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1136",
@@ -5567,7 +6449,10 @@
     "word": "Paloma",
     "definition": "Ave urbana de plumaje gris y pecho tornasolado que suele arrullar en plazas y parques.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1137",
@@ -5576,7 +6461,10 @@
     "word": "Pirámide",
     "definition": "Monumental construcción de piedra con base cuadrada y cuatro caras triangulares en Egipto.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1138",
@@ -5585,7 +6473,10 @@
     "word": "Pato",
     "definition": "Ave acuática de pico aplanado y patas con dedos unidos por membranas para nadar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1139",
@@ -5594,7 +6485,10 @@
     "word": "Papagayo",
     "definition": "Pájaro tropical de pico curvado y plumaje de vivos colores capaz de repetir palabras humanas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1140",
@@ -5711,7 +6605,10 @@
     "word": "Querubín",
     "definition": "Ángel representado en la pintura infantil como un niño alado regordete de mofletes sonrosados.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1150",
@@ -5720,7 +6617,10 @@
     "word": "Quilla",
     "definition": "Pieza de madera o acero de proa a popa sobre la que se asienta toda la estructura del barco.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1151",
@@ -5729,7 +6629,10 @@
     "word": "Quimono",
     "definition": "Prenda de vestir tradicional japonesa de mangas anchas cruzada por delante y atada con faja.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1152",
@@ -5738,7 +6641,10 @@
     "word": "Quesera",
     "definition": "Campana o plato especial con tapadera de cristal utilizado para conservar y servir el queso.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1153",
@@ -5747,7 +6653,10 @@
     "word": "Quijada",
     "definition": "Cada una de las dos mandíbulas de los vertebrados donde se asientan las piezas dentales.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1154",
@@ -5756,7 +6665,10 @@
     "word": "Quinteto",
     "definition": "Grupo musical compuesto por cinco cantantes o cinco instrumentistas que tocan juntos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1155",
@@ -5765,7 +6677,10 @@
     "word": "Quebracho",
     "definition": "Árbol americano de madera sumamente dura que apenas se pudre con la humedad.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1156",
@@ -5774,7 +6689,10 @@
     "word": "Quemadura",
     "definition": "Lesión dolorosa producida en la piel por el contacto con fuego, líquidos hirvientes o sol.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1157",
@@ -5887,7 +6805,10 @@
     "word": "Racimo",
     "definition": "Conjunto apretado de uvas o grosellas sostenidas por un tallo leñoso común.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1166",
@@ -5896,7 +6817,10 @@
     "word": "Remolque",
     "definition": "Vehículo de carga sin motor propio ideado para ser arrastrado por un coche o tractor.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1167",
@@ -5905,7 +6829,10 @@
     "word": "Rábano",
     "definition": "Planta de huerta con raíz carnosa picante y piel roja o blanca que se toma en ensaladas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1168",
@@ -5914,7 +6841,10 @@
     "word": "Refugio",
     "definition": "Lugar seguro o cabaña de montaña donde resguardarse de temporales y pasar la noche.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1169",
@@ -5923,7 +6853,10 @@
     "word": "Remo",
     "definition": "Pala de madera larga que se apoya en la borda del bote para empujar el agua y avanzar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1170",
@@ -5932,7 +6865,10 @@
     "word": "Rebaño",
     "definition": "Grupo numeroso de ovejas o cabras que pastan juntas en el campo cuidadas por un pastor.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1171",
@@ -5941,7 +6877,10 @@
     "word": "Rastro",
     "definition": "Huella, olor o señal que deja un animal o persona al desplazarse por el suelo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1172",
@@ -5950,7 +6889,10 @@
     "word": "Raqueta",
     "definition": "Bastidor ovalado con red de cuerdas tensadas y mango que se usa para jugar al tenis.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1173",
@@ -5959,7 +6901,10 @@
     "word": "Rubí",
     "definition": "Piedra preciosa de color rojo encendido casi tan dura y resistente como el diamante.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1174",
@@ -6047,7 +6992,10 @@
     "word": "Sartén",
     "definition": "Recipiente redondo de metal con mango largo que se usa en la cocina para freír huevos y tortitas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1181",
@@ -6056,7 +7004,10 @@
     "word": "Saco",
     "definition": "Bolsa grande y resistente de tela rústica usada para almacenar y transportar patatas o grano.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1182",
@@ -6065,7 +7016,10 @@
     "word": "Sello",
     "definition": "Pequeño trozo de papel engomado con dibujo que se pega en los sobres para enviar cartas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1183",
@@ -6074,7 +7028,10 @@
     "word": "Sillón",
     "definition": "Asiento individual amplio con brazos acolchados muy cómodo para leer en el salón.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1184",
@@ -6083,7 +7040,10 @@
     "word": "Soga",
     "definition": "Cuerda gruesa de esparto o cáñamo que se utiliza para atar bultos pesados o amarrar barcas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1185",
@@ -6092,7 +7052,10 @@
     "word": "Selva",
     "definition": "Bosque tropical húmedo, cálido y de vegetación exuberante donde habitan jaguares y monos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1186",
@@ -6101,7 +7064,10 @@
     "word": "Secador",
     "definition": "Aparato eléctrico que expulsa aire caliente para retirar la humedad del pelo tras la ducha.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1187",
@@ -6110,7 +7076,10 @@
     "word": "Suéter",
     "definition": "Prenda de punto de lana o algodón de manga larga que se viste para abrigar el tronco.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1188",
@@ -6119,7 +7088,10 @@
     "word": "Semilla",
     "definition": "Grano contenido en el interior de los frutos que al enterrarse y regarse germina una nueva planta.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1189",
@@ -6245,7 +7217,10 @@
     "word": "Tenedor",
     "definition": "Utensilio de mesa con mango y tres o cuatro puntas de metal para clavar los alimentos sólidos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1199",
@@ -6254,7 +7229,10 @@
     "word": "Trompeta",
     "definition": "Instrumento musical de viento-metal con boquilla y tres pistones que emite notas brillantes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1200",
@@ -6263,7 +7241,10 @@
     "word": "Tiza",
     "definition": "Barra de arcilla blanca o coloreada que se usa para escribir lecciones en las pizarras de la escuela.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1201",
@@ -6272,7 +7253,10 @@
     "word": "Trineo",
     "definition": "Vehículo sin ruedas provisto de patines con el que deslizarse a gran velocidad sobre la nieve.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1202",
@@ -6281,7 +7265,10 @@
     "word": "Toalla",
     "definition": "Pieza de felpa de algodón absorbente que usamos para secarnos el cuerpo tras bañarnos.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1203",
@@ -6290,7 +7277,10 @@
     "word": "Tallo",
     "definition": "Parte de las plantas que crece en sentido contrario a la raíz y sostiene las ramas, hojas y flores.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1204",
@@ -6299,7 +7289,10 @@
     "word": "Tímpano",
     "definition": "Membrana tensa y delgada del oído que vibra con las ondas sonoras permitiéndonos oír.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1205",
@@ -6308,7 +7301,10 @@
     "word": "Trigo",
     "definition": "Cereal de espigas doradas cuyos granos se muelen para fabricar la harina del pan.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1206",
@@ -6317,7 +7313,10 @@
     "word": "Tapón",
     "definition": "Pieza de corcho o plástico con la que se cierra herméticamente la boca de una botella.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1207",
@@ -6326,7 +7325,10 @@
     "word": "Trébol",
     "definition": "Planta pequeña de prado con tres hojas verdes redondas que raramente presenta cuatro.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1208",
@@ -6457,7 +7459,10 @@
     "word": "Urraca",
     "definition": "Ave de plumaje blanco y negro con reflejos irisados conocida por su afición a recoger objetos brillantes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1219",
@@ -6466,7 +7471,10 @@
     "word": "Ungüento",
     "definition": "Pomada medicinal aromática y grasa que se unta sobre la piel para aliviar rozaduras y golpes.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1220",
@@ -6475,7 +7483,10 @@
     "word": "Urna",
     "definition": "Caja cerrada con una ranura en la tapa donde se introducen papeletas de voto en las elecciones.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1221",
@@ -6484,7 +7495,10 @@
     "word": "Umbral",
     "definition": "Parte inferior de la puerta o entrada donde se pisa justo antes de entrar a una casa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1222",
@@ -6493,7 +7507,10 @@
     "word": "Urbanización",
     "definition": "Zona residencial de viviendas unifamiliares con jardines situada a las afueras de la ciudad.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1223",
@@ -6502,7 +7519,10 @@
     "word": "Utensilio",
     "definition": "Objeto o herramienta manual que se emplea para facilitar una tarea doméstica en la cocina.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1224",
@@ -6569,7 +7589,10 @@
     "word": "Vector",
     "definition": "Simpático villano con chándal naranja y gafas de Mi villano favorito que roba la Luna.",
     "profile": "kids",
-    "isPop": true
+    "isPop": true,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1230",
@@ -6637,7 +7660,10 @@
     "word": "Vainilla",
     "definition": "Especia aromática dulce muy apreciada que se saca de las vainas de una orquídea tropical.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1236",
@@ -6646,7 +7672,10 @@
     "word": "Veleta",
     "definition": "Figura metálica giratoria colocada en el tejado que gira indicando la dirección del viento.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1237",
@@ -6655,7 +7684,10 @@
     "word": "Vaso",
     "definition": "Recipiente cilíndrico de vidrio o plástico que llenamos de zumo o agua para beber en la mesa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1238",
@@ -6664,7 +7696,10 @@
     "word": "Ventana",
     "definition": "Abertura practicada en la pared con cristal para que entre la luz natural del día y ventilar.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1239",
@@ -6673,7 +7708,10 @@
     "word": "Vivero",
     "definition": "Instalación comercial especializada donde se germinan, cuidan y venden plantas y macetas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1240",
@@ -6682,7 +7720,10 @@
     "word": "Víbora",
     "definition": "Serpiente venenosa con cabeza triangular de pupilas verticales que habita en zonas pedregosas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1241",
@@ -6691,7 +7732,10 @@
     "word": "Vajilla",
     "definition": "Conjunto completo de platos, tazas y fuentes que se utiliza para servir la comida a la mesa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1242",
@@ -6700,7 +7744,10 @@
     "word": "Venda",
     "definition": "Tira elástica de gasa que se enrolla firmemente sobre una articulación lastimada para inmovilizarla.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1243",
@@ -6709,7 +7756,10 @@
     "word": "Vestidor",
     "definition": "Habitación o zona de la casa acondicionada con armarios abiertos para guardar la ropa.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1244",
@@ -6836,7 +7886,10 @@
     "word": "Saxofón",
     "definition": "Instrumento musical de viento fabricado en latón dorado con boquilla de caña que suena en el jazz.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1255",
@@ -6845,7 +7898,10 @@
     "word": "Excavadora",
     "definition": "Potente máquina de construcción con una gran pala frontal que remueve y carga tierra en zanjas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1256",
@@ -6972,7 +8028,10 @@
     "word": "Yunque",
     "definition": "Bloque de acero macizo sobre el que el herrero golpea el metal con martillo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1267",
@@ -6981,7 +8040,10 @@
     "word": "Yodo",
     "definition": "Elemento químico y líquido oscuro desinfectante que se aplica en las heridas para curarlas.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1268",
@@ -6990,7 +8052,10 @@
     "word": "Yacaré",
     "definition": "Caimán de gran tamaño propio de los ríos y pantanos de Sudamérica.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1269",
@@ -6999,7 +8064,10 @@
     "word": "Yuca",
     "definition": "Planta tropical cuya raíz alargada de carne blanca y piel marrón se come cocida como la patata.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1270",
@@ -7118,7 +8186,10 @@
     "word": "Zapatilla",
     "definition": "Calzado ligero y cómodo de tela o cuero con suela de goma que usamos para hacer deporte.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1280",
@@ -7127,7 +8198,10 @@
     "word": "Zócalo",
     "definition": "Franja inferior de una pared que se pinta o recubre de azulejos para protegerla de golpes y roces.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1281",
@@ -7136,7 +8210,10 @@
     "word": "Zumbido",
     "definition": "Sonido continuo, monótono y apagado que hacen las abejas y abejorros al volar cerca.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1282",
@@ -7145,7 +8222,10 @@
     "word": "Zapatero",
     "definition": "Artesano que tiene por oficio arreglar suelas, poner tapas y coser calzado estropeado.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   },
   {
     "id": "1283",
@@ -7154,6 +8234,9 @@
     "word": "Zarzamora",
     "definition": "Fruta silvestre formada por pequeños granos negros jugosos que crece en zarzas espinosas de campo.",
     "profile": "kids",
-    "isPop": false
+    "isPop": false,
+    "also": [
+      "teens"
+    ]
   }
 ]
