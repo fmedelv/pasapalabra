@@ -50,6 +50,10 @@ function setMuted(muted: boolean) {
   settings.musicMuted = muted
 }
 
+/** Versión de lo que se está viendo; «local» si no viene del despliegue de GitHub. */
+const version = `v${__APP_VERSION__}${__APP_COMMIT__ ? '' : ' · local'}`
+const versionDetail = __APP_COMMIT__ ? `Publicada desde el commit ${__APP_COMMIT__}` : 'Copia local, sin publicar'
+
 const tabs: { id: Screen; label: string }[] = [
   { id: 'setup', label: 'Jugar' },
   { id: 'players', label: 'Jugadores' },
@@ -65,7 +69,7 @@ const tabs: { id: Screen; label: string }[] = [
   <GameView v-if="screen === 'game'" />
   <template v-else>
     <header class="top">
-      <span class="brand">Pasapalabra</span>
+      <span class="brand">Pasapalabra<small class="version" :title="versionDetail">{{ version }}</small></span>
       <VolumeControl v-if="settings.music || settings.effects" class="vol" :volume="settings.musicVolume" :muted="settings.musicMuted" @volume="setVolume" @mute="setMuted" />
       <nav aria-label="Principal">
         <button
@@ -93,8 +97,9 @@ const tabs: { id: Screen; label: string }[] = [
 
 <style scoped>
 .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 18px clamp(16px, 4vw, 40px); }
-.brand { font-weight: 800; font-size: 1.4rem; font-stretch: 75%; color: var(--gold); }
+.brand { position: relative; font-weight: 800; font-size: 1.4rem; font-stretch: 75%; color: var(--gold); }
 .vol { width: 230px; margin-left: auto; }
+.version { position: absolute; top: 100%; left: 0; font-size: 0.75rem; font-weight: 400; font-stretch: 100%; white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
 nav { display: flex; gap: 6px; }
 nav button { background: none; border-color: transparent; }
 nav button[aria-current='page'] { border-color: var(--gold); color: var(--gold); }

@@ -59,6 +59,10 @@ npm run build          # genera dist/
 npm run validate-bank  # valida el banco de palabras
 ```
 
+## Versión
+
+La versión aparece debajo del título «Pasapalabra», en la cabecera (no durante la partida). Sale de `version` en `package.json` y se sube (1.2 → 1.3) en cada cambio que se publica. Si pone «local», no es la web publicada; al pasar el ratón por encima en la web se ve el commit desplegado.
+
 ## Publicar en GitHub Pages
 
 Cada push a `main` ejecuta `.github/workflows/deploy.yml`, que pasa los tests, construye la web y la publica en `https://fmedelv.github.io/pasapalabra/`.
