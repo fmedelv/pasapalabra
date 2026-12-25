@@ -3,7 +3,7 @@ import { createGame, reduce } from '../core/engine'
 import { createRng } from '../core/rng'
 import { bank } from '../data/bank'
 import { commandToAction, createDeduper, generateCode } from './commands'
-import { isHostMessage, isPresenterMessage, COMMANDS } from './protocol'
+import { isHostMessage, isPresenterMessage, COMMANDS, MAX_PHOTO_CHARS } from './protocol'
 import { buildPresenterView, VERDICT_MS } from './view'
 
 const colorOf = (id: string) => (id === 'a' ? '#112233' : '#aabbcc')
@@ -62,6 +62,29 @@ describe('vista del presentador', () => {
     const v = buildPresenterView(g, { now: 3, colorOf, verdict: null })
     expect(v.phase).toBe('finished')
     expect(v.entry).toBeNull()
+  })
+})
+
+describe('fotos desde el móvil', () => {
+  const image = 'data:image/jpeg;base64,/9j/4AAQ=='
+  const roster = [{ id: 'a', name: 'Ana', color: '#112233' }]
+  it('sin partida se envían los jugadores guardados; con partida, no', () => {
+    expect(buildPresenterView(null, { now: 0, colorOf, verdict: null, roster }).roster).toEqual(roster)
+    const g = reduce(base(), { type: 'start', at: 0 })
+    expect(buildPresenterView(g, { now: 0, colorOf, verdict: null, roster }).roster).toEqual([])
+  })
+  it('solo se aceptan imágenes JPEG incrustadas y de tamaño razonable', () => {
+    const msg = { t: 'photo', id: 'x', playerId: 'a', image }
+    expect(isPresenterMessage(msg)).toBe(true)
+    expect(isPresenterMessage({ ...msg, playerId: undefined })).toBe(false)
+    expect(isPresenterMessage({ ...msg, image: 'https://ejemplo.test/foto.jpg' })).toBe(false)
+    expect(isPresenterMessage({ ...msg, image: 'data:image/svg+xml;base64,AAAA' })).toBe(false)
+    expect(isPresenterMessage({ ...msg, image: image.replace('=', 'A'.repeat(MAX_PHOTO_CHARS)) })).toBe(false)
+  })
+  it('la pantalla puede enviar una miniatura o indicar que ya no hay foto', () => {
+    expect(isHostMessage({ t: 'photo', playerId: 'a', image })).toBe(true)
+    expect(isHostMessage({ t: 'photo', playerId: 'a', image: null })).toBe(true)
+    expect(isHostMessage({ t: 'photo', playerId: 'a' })).toBe(false)
   })
 })
 

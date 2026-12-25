@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** Iconos de trazo para los botones de solo icono. Son decorativos: el botón que los contiene lleva el nombre accesible. */
-defineProps<{ name: 'check' | 'x' | 'skip' | 'pause' | 'play' | 'undo' | 'volume' | 'mute' }>()
+defineProps<{ name: 'check' | 'x' | 'skip' | 'pause' | 'play' | 'undo' | 'volume' | 'mute' | 'camera' }>()
 </script>
 
 <template>
@@ -17,6 +17,10 @@ defineProps<{ name: 'check' | 'x' | 'skip' | 'pause' | 'play' | 'undo' | 'volume
     <template v-else-if="name === 'mute'">
       <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" />
       <path d="M16 9.5l5 5M21 9.5l-5 5" />
+    </template>
+    <template v-else-if="name === 'camera'">
+      <path d="M4 8h3.5l1.5-2.5h6L16.5 8H20v11H4z" />
+      <circle cx="12" cy="13" r="3" />
     </template>
     <template v-else-if="name === 'undo'">
       <path d="M9 5L4 10l5 5" />

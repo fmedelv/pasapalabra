@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
-import { readableTextColor } from '../app/color'
+import { resizeToDataUrl } from '../app/image'
 import Icon from '../components/Icon.vue'
+import PhotoPicker from '../components/PhotoPicker.vue'
+import PlayerAvatar from '../components/PlayerAvatar.vue'
 import VolumeControl from '../components/VolumeControl.vue'
-import type { Command, PresenterView } from '../remote/protocol'
+import type { Command, PhotoMessage, PresenterView } from '../remote/protocol'
 import { connectToHost, type ClientStatus, type PresenterClient } from '../remote/transport'
 
 /** Mando del presentador, pensado para el móvil: lee la definición, ve la solución y valida con botones grandes. */
@@ -90,6 +92,47 @@ function surrender() {
   if (confirm(`¿Seguro que ${active.value?.name ?? 'el jugador'} se rinde? Las letras pendientes quedarán sin responder.`)) send('surrender')
 }
 
+/** Miniaturas que envía la pantalla. */
+const photos = ref<Record<string, string>>({})
+/** Fotos pendientes de que la pantalla confirme que las ha guardado, por jugador. */
+const uploads = ref<Record<string, PhotoMessage>>({})
+/** Imágenes que se están reduciendo antes de enviarlas. */
+const preparing = ref<Record<string, boolean>>({})
+const photoError = ref('')
+
+const photoOf = (id: string) => uploads.value[id]?.image ?? photos.value[id]
+const isSending = (id: string) => id in uploads.value || id in preparing.value
+/** Con el reloj en marcha no se ofrece: abrir la cámara corta la conexión y dejaría el turno sin presentador. */
+const canPhoto = computed(() => view.value?.phase !== 'playing')
+
+async function pickPhoto(player: { id: string; name: string }, file: File) {
+  photoError.value = ''
+  preparing.value[player.id] = true
+  try {
+    const image = await resizeToDataUrl(file, 1024)
+    const message: PhotoMessage = { t: 'photo', id: crypto.randomUUID(), playerId: player.id, image }
+    uploads.value[player.id] = message
+    // Al volver de la cámara la conexión suele estar rehaciéndose: si no sale ahora, se envía al reconectar.
+    client?.send({ ...message })
+  } catch {
+    photoError.value = `No se pudo leer la foto de ${player.name}. Prueba con otra imagen.`
+  } finally {
+    delete preparing.value[player.id]
+  }
+}
+
+function resendPhotos() {
+  for (const message of Object.values(uploads.value)) client?.send({ ...message })
+}
+
+function onPhotoAck(id: string, ok: boolean) {
+  const upload = Object.values(uploads.value).find((u) => u.id === id)
+  if (!upload) return
+  delete uploads.value[upload.playerId]
+  if (ok) photos.value[upload.playerId] = upload.image
+  else photoError.value = 'La pantalla no pudo guardar la foto. Inténtalo de nuevo.'
+}
+
 /** Mantiene la pantalla del móvil encendida mientras se presenta; si no se puede, no pasa nada. */
 async function keepAwake() {
   try {
@@ -109,9 +152,17 @@ function onVisible() {
 
 onMounted(() => {
   client = connectToHost(props.code, {
-    onStatus: (s) => (status.value = s),
+    onStatus: (s) => {
+      status.value = s
+      if (s === 'open') resendPhotos()
+    },
     onMessage: (m) => {
-      if (m.t !== 'state') return
+      if (m.t === 'ack') return onPhotoAck(m.id, m.ok !== false)
+      if (m.t === 'photo') {
+        if (m.image) photos.value[m.playerId] = m.image
+        else delete photos.value[m.playerId]
+        return
+      }
       view.value = m.view
       receivedAt.value = Date.now()
     },
@@ -136,9 +187,27 @@ onBeforeUnmount(() => {
       <p class="room">Sala {{ code }}</p>
     </header>
 
+    <p v-if="photoError" class="photo-error" role="alert">{{ photoError }}</p>
+
     <section v-if="!view || view.phase === 'idle'" class="center">
       <h1>Presentador</h1>
       <p>{{ status === 'open' ? 'Conectado. Esperando a que empiece la partida en la pantalla.' : 'Buscando la pantalla del juego…' }}</p>
+      <div v-if="view?.roster?.length" class="roster">
+        <h2>Fotos de los jugadores</h2>
+        <PhotoPicker
+          v-for="p in view.roster"
+          :key="p.id"
+          class="row"
+          :player="p"
+          :image="photoOf(p.id)"
+          :size="52"
+          :sending="isSending(p.id)"
+          @pick="(f) => pickPhoto(p, f)"
+        >
+          <strong>{{ p.name }}</strong>
+          <span class="action">{{ isSending(p.id) ? 'Enviando…' : photoOf(p.id) ? 'Cambiar foto' : 'Añadir foto' }}</span>
+        </PhotoPicker>
+      </div>
     </section>
 
     <template v-else>
@@ -146,9 +215,7 @@ onBeforeUnmount(() => {
 
       <section v-if="view.phase !== 'finished'" class="turn">
         <div class="who" v-if="active">
-          <span class="avatar" :style="{ background: active.color, color: readableTextColor(active.color) }" aria-hidden="true">
-            {{ active.name.slice(0, 2).toUpperCase() }}
-          </span>
+          <PlayerAvatar :name="active.name" :image="photoOf(active.id)" :color="active.color" :seed="active.id" :size="40" aria-hidden="true" />
           <strong>{{ active.name }}</strong>
         </div>
         <p class="clock" :class="{ low: remaining < 15000 }" aria-label="Tiempo restante">{{ fmt(remaining) }}</p>
@@ -179,9 +246,7 @@ onBeforeUnmount(() => {
 
       <section class="board" aria-label="Marcador">
         <div v-for="p in view.players" :key="p.id" class="row" :class="{ on: p.active }">
-          <span class="avatar small" :style="{ background: p.color, color: readableTextColor(p.color) }" aria-hidden="true">
-            {{ p.name.slice(0, 2).toUpperCase() }}
-          </span>
+          <PhotoPicker :player="p" :image="photoOf(p.id)" :size="34" :sending="isSending(p.id)" :disabled="!canPhoto" @pick="(f) => pickPhoto(p, f)" />
           <strong>{{ p.name }}</strong>
           <span class="score"><span class="ok">{{ p.correct }}</span> / <span class="bad">{{ p.wrong }}</span></span>
           <time>{{ p.finished ? 'fin' : fmt(p.remainingMs) }}</time>
@@ -237,8 +302,11 @@ header p { margin: 0; }
 .inline { width: 1.1em; height: 1.1em; vertical-align: -0.2em; }
 .turn { display: flex; justify-content: space-between; align-items: center; }
 .who { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; }
-.avatar { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; font-weight: 700; box-shadow: 0 0 0 2px var(--gold); flex: none; }
-.avatar.small { width: 28px; height: 28px; font-size: 0.75rem; box-shadow: none; }
+.photo-error { margin: 0; color: var(--bad); }
+.roster { display: grid; gap: 10px; width: 100%; text-align: left; }
+.roster h2 { margin: 8px 0 0; font-size: 1.1rem; }
+.roster .row { gap: 16px; padding: 12px 14px; }
+.action { color: var(--gold); font-size: 0.95rem; }
 .clock { margin: 0; font-size: 2.8rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1; }
 .clock.low { color: var(--bad); }
 .clue {
@@ -331,7 +399,6 @@ footer { display: flex; justify-content: center; gap: 24px; }
   .solution strong { font-size: 1.3rem; }
   .clock { font-size: 2rem; }
   .who { font-size: 1.05rem; }
-  .avatar { width: 32px; height: 32px; font-size: 0.8rem; }
   .row { padding: 5px 10px; }
 }
 </style>

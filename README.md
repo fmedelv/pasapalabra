@@ -23,6 +23,8 @@ Opción de los ajustes de partida, desactivada por defecto (con ella apagada tod
 2. Escanea el QR con el móvil (abre `#/presentador/CÓDIGO`). Quedan emparejados.
 3. La partida va siempre en modo manual. Mientras el móvil esté conectado, la pantalla oculta la definición (opcional) y la solución; si se desconecta, la definición vuelve a verse y la partida sigue con los controles de siempre.
 
+Desde el móvil también se puede poner o cambiar la foto de cada jugador, con la cámara o desde la galería: antes de empezar, en la lista de jugadores; con la partida empezada, tocando su avatar en el marcador (no mientras corre el reloj). La foto se reduce en el móvil, se ve al momento en la pantalla y queda guardada en ella con el jugador. Si la conexión se corta al abrir la cámara, se envía al reconectar.
+
 La pantalla es la que manda: lleva el motor y el reloj, así que no hay que sincronizar relojes. El móvil recibe el estado cada segundo, reconecta solo si se corta y mantiene la pantalla encendida si el navegador lo permite. Una orden repetida por la red no puntúa dos veces.
 
 La conexión usa WebRTC con PeerJS: el servicio público de PeerJS solo hace de intermediario para el primer saludo y los datos van directos entre los dos dispositivos, normalmente por la red local. Pueden fallar redes que aíslan los dispositivos entre sí (típicas de wifis de invitados). Se puede usar un servidor de saludo propio con `VITE_PEER_HOST`, `VITE_PEER_PORT`, `VITE_PEER_PATH` y `VITE_PEER_SECURE`.

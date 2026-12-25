@@ -1,6 +1,6 @@
 import { scoreOf } from '../core/engine'
 import type { GameState } from '../core/types'
-import type { PresenterView } from './protocol'
+import type { PresenterView, RosterPlayer } from './protocol'
 
 export interface Verdict {
   word: string
@@ -17,11 +17,11 @@ export const VERDICT_MS = 3000
  */
 export function buildPresenterView(
   game: GameState | null,
-  ctx: { now: number; colorOf: (id: string) => string; verdict: Verdict | null; audio?: PresenterView['audio'] },
+  ctx: { now: number; colorOf: (id: string) => string; verdict: Verdict | null; audio?: PresenterView['audio']; roster?: RosterPlayer[] },
 ): PresenterView {
   const audio = ctx.audio ?? { enabled: false, volume: 0, muted: false }
   if (!game || game.status === 'lobby') {
-    return { phase: 'idle', entry: null, players: [], remainingMs: 0, canUndo: false, verdict: null, audio }
+    return { phase: 'idle', entry: null, players: [], roster: ctx.roster ?? [], remainingMs: 0, canUndo: false, verdict: null, audio }
   }
 
   const paused = game.status === 'playing' && game.paused
@@ -46,7 +46,7 @@ export function buildPresenterView(
   const verdict = ctx.verdict && ctx.now - ctx.verdict.at < VERDICT_MS ? { word: ctx.verdict.word, correct: ctx.verdict.correct } : null
 
   if (game.status === 'finished') {
-    return { phase: 'finished', entry: null, players, remainingMs: 0, canUndo: false, verdict, audio }
+    return { phase: 'finished', entry: null, players, roster: [], remainingMs: 0, canUndo: false, verdict, audio }
   }
 
   const active = game.players[game.activeIndex]!
@@ -55,6 +55,7 @@ export function buildPresenterView(
     phase: paused ? 'paused' : running ? 'playing' : 'waiting',
     entry: entry ? { letter: entry.letter, prompt: entry.prompt, definition: entry.definition, word: entry.word } : null,
     players,
+    roster: [],
     remainingMs: players[game.activeIndex]!.remainingMs,
     // En pausa no se puede deshacer, así que no se ofrece.
     canUndo: game.history.length > 0 && !paused,

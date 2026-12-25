@@ -1,9 +1,10 @@
 import { computed, ref, watch } from 'vue'
 import { colorFromSeed } from './color'
+import { thumbnail } from './image'
 import { settings } from './settings'
-import { dispatch, game, lastResult, playersById } from './store'
+import { dispatch, game, lastResult, players, playersById, savePlayer } from './store'
 import { commandToAction, createDeduper, generateCode } from '../remote/commands'
-import type { PresenterMessage } from '../remote/protocol'
+import type { PhotoMessage, PresenterMessage } from '../remote/protocol'
 import type { HostLink, PresenterHost } from '../remote/transport'
 import { buildPresenterView } from '../remote/view'
 
@@ -37,6 +38,9 @@ let timer: ReturnType<typeof setInterval> | undefined
 let lastSeen = 0
 let lastSignature = ''
 const alreadyApplied = createDeduper()
+/** Foto de cada jugador que el móvil conectado ya tiene, para enviar solo las que cambian. */
+const sentPhotos = new Map<string, string>()
+const THUMB_SIDE = 160
 
 function loadCode(): string {
   try {
@@ -65,6 +69,7 @@ function publish(force: boolean) {
     colorOf: (id) => playersById.value.get(id)?.color ?? colorFromSeed(id),
     verdict: last ? { word: last.word, correct: last.correct, at: last.at } : null,
     audio: { enabled: settings.music || settings.effects, volume: settings.musicVolume, muted: settings.musicMuted },
+    roster: players.value.map((p) => ({ id: p.id, name: p.name, color: p.color ?? colorFromSeed(p.id) })),
   })
   // La firma ignora el reloj: solo se envía al instante lo que cambia en la partida; el reloj va con el envío periódico.
   const signature = JSON.stringify({ ...view, remainingMs: 0, players: view.players.map((p) => ({ ...p, remainingMs: 0 })) })
@@ -73,10 +78,49 @@ function publish(force: boolean) {
   link.send({ t: 'state', view })
 }
 
+/** Envía al móvil las miniaturas que aún no tiene o que han cambiado. */
+async function publishPhotos() {
+  const target = link
+  if (!target) return
+  for (const { id, avatar } of players.value) {
+    if (sentPhotos.get(id) === avatar) continue
+    if (avatar) sentPhotos.set(id, avatar)
+    else sentPhotos.delete(id)
+    try {
+      const image = avatar ? await thumbnail(avatar, THUMB_SIDE) : null
+      // Si mientras tanto cambió la foto o el móvil, otro envío se ocupa.
+      if (link === target && playersById.value.get(id)?.avatar === avatar) target.send({ t: 'photo', playerId: id, image })
+    } catch {
+      // Foto ilegible: el móvil se queda con las iniciales.
+    }
+  }
+}
+
+/** Guarda la foto con el jugador, igual que si se hubiera puesto desde la pestaña Jugadores. */
+async function receivePhoto(message: PhotoMessage) {
+  const player = playersById.value.get(message.playerId)
+  let ok = false
+  if (player) {
+    try {
+      await savePlayer({ ...player, avatar: message.image })
+      ok = true
+    } catch {
+      // Sin espacio o almacenamiento bloqueado: se avisa al móvil.
+    }
+  }
+  link?.send({ t: 'ack', id: message.id, ok })
+}
+
 function onMessage(message: PresenterMessage) {
   lastSeen = Date.now()
   if (presenterStatus.value === 'waiting') presenterStatus.value = 'connected'
-  if (message.t === 'hello') return publish(true)
+  if (message.t === 'hello') {
+    publish(true)
+    sentPhotos.clear()
+    void publishPhotos()
+    return
+  }
+  if (message.t === 'photo') return void receivePhoto(message)
   if (message.t === 'audio') {
     if (message.volume !== undefined) settings.musicVolume = message.volume
     if (message.muted !== undefined) settings.musicMuted = message.muted
@@ -148,5 +192,6 @@ function tick() {
 /** Activa o desactiva el presentador según el ajuste. Se llama una vez al arrancar la aplicación. */
 export function initPresenter() {
   watch(() => settings.presenter, (on) => (on ? void start() : stop()), { immediate: true })
-  watch([game, lastResult, () => settings.music, () => settings.effects, () => settings.musicVolume, () => settings.musicMuted], () => publish(false), { flush: 'post' })
+  watch(players, () => void publishPhotos())
+  watch([game, players, lastResult, () => settings.music, () => settings.effects, () => settings.musicVolume, () => settings.musicMuted], () => publish(false), { flush: 'post' })
 }
